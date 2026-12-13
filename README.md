@@ -30,6 +30,16 @@ Click a `.md` file in the left panel.
 
 This opens the preview, so you can read the notes with all the pictures and diagrams.
 
+## Want your own copy? Fork it
+
+1. Click the **Fork** button at the top right of this page.
+2. Clone your fork: `git clone https://github.com/<your-username>/7th-sem-notes.git`
+3. To get new notes from the original later, run:
+```
+git remote add upstream https://github.com/satyaki-ai/7th-sem-notes.git
+git pull upstream main
+```
+
 ## Which file to open
 
 | Subject | File |
