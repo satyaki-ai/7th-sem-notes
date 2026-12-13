@@ -1,0 +1,9 @@
+flowchart LR
+  P["Packet arrives<br/>src IP, dst IP,<br/>port, protocol"] --> R1{"Rule 1<br/>port 443 to<br/>web server?"}
+  R1 -- match --> A["ALLOW<br/>forward"]
+  R1 -- no --> R2{"Rule 2<br/>blocked IP<br/>or port?"}
+  R2 -- match --> D["DENY<br/>drop + log"]
+  R2 -- no --> R3{"More<br/>rules..."}
+  R3 -- none matched --> DEF["DEFAULT DENY<br/>not allowed = blocked"]
+  A --> L["Log entry"]
+  D --> L

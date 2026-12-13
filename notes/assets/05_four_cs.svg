@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="635.4pt" height="420.768pt" viewBox="0 0 635.4 420.768" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:44:53.808418</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 420.768 
+L 635.4 420.768 
+L 635.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.7176 216.621 
+L 285.7824 216.621 
+Q 293.148 216.621 293.148 209.1366 
+L 293.148 74.4174 
+Q 293.148 66.933 285.7824 66.933 
+L 42.7176 66.933 
+Q 35.352 66.933 35.352 74.4174 
+L 35.352 209.1366 
+Q 35.352 216.621 42.7176 216.621 
+z
+" clip-path="url(#pb5895f5d99)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 349.6176 216.621 
+L 592.6824 216.621 
+Q 600.048 216.621 600.048 209.1366 
+L 600.048 74.4174 
+Q 600.048 66.933 592.6824 66.933 
+L 349.6176 66.933 
+Q 342.252 66.933 342.252 74.4174 
+L 342.252 209.1366 
+Q 342.252 216.621 349.6176 216.621 
+z
+" clip-path="url(#pb5895f5d99)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.7176 391.257 
+L 285.7824 391.257 
+Q 293.148 391.257 293.148 383.7726 
+L 293.148 249.0534 
+Q 293.148 241.569 285.7824 241.569 
+L 42.7176 241.569 
+Q 35.352 241.569 35.352 249.0534 
+L 35.352 383.7726 
+Q 35.352 391.257 42.7176 391.257 
+z
+" clip-path="url(#pb5895f5d99)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 349.6176 391.257 
+L 592.6824 391.257 
+Q 600.048 391.257 600.048 383.7726 
+L 600.048 249.0534 
+Q 600.048 241.569 592.6824 241.569 
+L 349.6176 241.569 
+Q 342.252 241.569 342.252 249.0534 
+L 342.252 383.7726 
+Q 342.252 391.257 349.6176 391.257 
+z
+" clip-path="url(#pb5895f5d99)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 317.7 263.3985 
+C 328.280808 263.3985 338.429678 259.126897 345.911439 251.524462 
+C 353.3932 243.922028 357.597 233.609466 357.597 222.858 
+C 357.597 212.106534 353.3932 201.793972 345.911439 194.191538 
+C 338.429678 186.589103 328.280808 182.3175 317.7 182.3175 
+C 307.119192 182.3175 296.970322 186.589103 289.488561 194.191538 
+C 282.0068 201.793972 277.803 212.106534 277.803 222.858 
+C 277.803 233.609466 282.0068 243.922028 289.488561 251.524462 
+C 296.970322 259.126897 307.119192 263.3985 317.7 263.3985 
+z
+" clip-path="url(#pb5895f5d99)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="317.7" y="31.553156" transform="rotate(-0 317.7 31.553156)">The Four C's of e-commerce (syllabus)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="317.7" y="51.210759" transform="rotate(-0 317.7 51.210759)">Convergence · Collaborative computing · Content management · Call center</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="164.25" y="94.9995" transform="rotate(-0 164.25 94.9995)">1  CONVERGENCE</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(87.044531 148.747375)">telecom + computing + media</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(86.060937 163.247375)">merge into one digital platform</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(55.039062 177.747375)">e.g. smartphone, Jio (telecom + TV + shop)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="471.15" y="94.9995" transform="rotate(-0 471.15 94.9995)">2  COLLABORATIVE COMPUTING</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(393.89375 148.747375)">people in different places work</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(412.380469 163.247375)">together over networks</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(377.085938 177.747375)">e.g. shared CAD, Google Docs, Teams</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="164.25" y="269.6355" transform="rotate(-0 164.25 269.6355)">3  CONTENT MANAGEMENT</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(90.510937 323.383375)">create, store, publish, update</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(79.625 337.883375)">web content (text, images, video)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(75.9125 352.383375)">e.g. WordPress, product catalogues</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="471.15" y="269.6355" transform="rotate(-0 471.15 269.6355)">4  CALL CENTER</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(390.046094 323.383375)">central office of agents handling</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(383.408594 338.263844)">customer calls (inbound/outbound)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(412.094531 352.383375)">e.g. bank 1800 helpline</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle" x="317.7" y="226.234953" transform="rotate(-0 317.7 226.234953)">4 C's</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb5895f5d99">
+   <rect x="10.8" y="10.8" width="613.8" height="399.168"/>
+  </clipPath>
+ </defs>
+</svg>

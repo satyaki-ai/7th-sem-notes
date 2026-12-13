@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="536.576pt" height="548.28pt" viewBox="0 0 536.576 548.28" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:59:34.813883</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 548.28 
+L 536.576 548.28 
+L 536.576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 366.896999 67.695717 
+C 336.004919 53.346728 302.349915 45.912 268.288 45.912 
+C 234.226085 45.912 200.571081 53.346728 169.679001 67.695717 
+L 228.844401 195.073487 
+C 241.201232 189.333891 254.663234 186.36 268.288 186.36 
+C 281.912766 186.36 295.374768 189.333891 307.731599 195.073487 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 495.749623 224.723052 
+C 487.707217 191.624203 472.53637 160.676185 451.299113 134.045507 
+C 430.061857 107.414829 403.265601 85.737765 372.786213 70.531813 
+L 310.087285 196.207925 
+C 322.27904 202.290306 332.997543 210.961132 341.492445 221.613403 
+C 349.987348 232.265674 356.055687 244.644881 359.272649 257.884421 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 453.319005 423.369032 
+C 474.18237 396.444432 488.919636 365.287612 496.499126 332.0797 
+C 504.078615 298.871788 504.319234 264.406203 497.204138 231.095702 
+L 359.854455 260.433481 
+C 362.700494 273.757681 362.604246 287.543915 359.57245 300.82708 
+C 356.540655 314.110245 350.645748 326.572973 342.300402 337.342813 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 271.556267 514.049183 
+C 305.614862 513.573604 339.16278 505.669704 369.851506 490.890793 
+C 400.540231 476.111881 427.636534 454.811064 449.243543 428.479501 
+L 340.670217 339.387 
+C 332.027414 349.919626 321.188892 358.439953 308.913402 364.351517 
+C 296.637912 370.263082 283.218745 373.424642 269.595307 373.614873 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 87.332457 428.479501 
+C 108.939466 454.811064 136.035769 476.111881 166.724494 490.890793 
+C 197.41322 505.669704 230.961138 513.573604 265.019733 514.049183 
+L 266.980693 373.614873 
+C 253.357255 373.424642 239.938088 370.263082 227.662598 364.351517 
+C 215.387108 358.439953 204.548586 349.919626 195.905783 339.387 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #fbe3ed; stroke: #ee7fac; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 39.371862 231.095702 
+C 32.256766 264.406203 32.497385 298.871788 40.076874 332.0797 
+C 47.656364 365.287612 62.39363 396.444432 83.256995 423.369032 
+L 194.275598 337.342813 
+C 185.930252 326.572973 180.035345 314.110245 177.00355 300.82708 
+C 173.971754 287.543915 173.875506 273.757681 176.721545 260.433481 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 163.789787 70.531813 
+C 133.310399 85.737765 106.514143 107.414829 85.276887 134.045507 
+C 64.03963 160.676185 48.868783 191.624203 40.826377 224.723052 
+L 177.303351 257.884421 
+C 180.520313 244.644881 186.588652 232.265674 195.083555 221.613403 
+C 203.578457 210.961132 214.29696 202.290306 226.488715 196.207925 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 268.288 364.2608 
+C 290.636347 364.2608 312.072372 355.381708 327.87504 339.57904 
+C 343.677708 323.776372 352.5568 302.340347 352.5568 279.992 
+C 352.5568 257.643653 343.677708 236.207628 327.87504 220.40496 
+C 312.072372 204.602292 290.636347 195.7232 268.288 195.7232 
+C 245.939653 195.7232 224.503628 204.602292 208.70096 220.40496 
+C 192.898292 236.207628 184.0192 257.643653 184.0192 279.992 
+C 184.0192 302.340347 192.898292 323.776372 208.70096 339.57904 
+C 224.503628 355.381708 245.939653 364.2608 268.288 364.2608 
+z
+" clip-path="url(#pebfae3adea)" style="fill: #ffffff; stroke: #191919; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="268.288" y="105.989549" transform="rotate(-0 268.288 105.989549)">Finance (FI/CO)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(229.646781 136.752957)">GL · AR/AP · assets</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(232.859516 146.595199)">costing · budgets</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(349.338553 161.381569)">Manufacturing /</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(349.768397 173.98444)">Production (PP)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(352.903108 198.446732)">MRP · BOM · capacity</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(352.29067 208.288975)">shop-floor scheduling</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(374.867233 300.005504)">Human Resources</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(395.756491 312.607555)">(HR / HCM)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(386.86346 337.070667)">payroll · attendance</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(394.841163 346.91291)">recruit · training</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(323.944993 411.173268)">Plant</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(285.617532 423.77614)">Maintenance (PM)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(290.838454 448.238432)">preventive · breakdown</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(315.088673 458.080674)">work orders</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(169.499796 411.173679)">Materials</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(141.472999 423.775729)">Management (MM)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(151.133249 448.238432)">purchasing · inventory</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(160.078937 458.080674)">vendors · invoices</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(87.265407 300.005914)">Quality</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(53.580915 312.607965)">Management (QM)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(77.434025 337.070667)">inspection · QC</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(70.38715 346.91291)">quality certificates</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(117.965338 161.381569)">Sales &amp;</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(90.085377 173.98444)">Distribution (SD)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(109.179736 198.446732)">orders · pricing</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(107.445564 208.288975)">delivery · billing</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'" transform="translate(237.584875 266.544816)">CENTRAL</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'" transform="translate(233.222688 280.947159)">DATABASE</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(231.155617 316.892778)">one copy of data,</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(228.227766 327.095102)">shared in real time</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="268.288" y="22.504" transform="rotate(-0 268.288 22.504)">ERP: business modules around one central database</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="268.288" y="532.7984" transform="rotate(-0 268.288 532.7984)">Mnemonic (clockwise): 'Fat Monkeys Hate Peeling Mangoes Quite Slowly'</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pebfae3adea">
+   <rect x="10.8" y="10.8" width="514.976" height="526.68"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="719.1pt" height="454.032pt" viewBox="0 0 719.1 454.032" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:51:19.107691</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 454.032 
+L 719.1 454.032 
+L 719.1 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.12 181.24765 
+L 230.28 181.24765 
+Q 238.65 181.24765 238.65 173.672199 
+L 238.65 81.50421 
+Q 238.65 73.928759 230.28 73.928759 
+L 33.12 73.928759 
+Q 24.75 73.928759 24.75 81.50421 
+L 24.75 173.672199 
+Q 24.75 181.24765 33.12 181.24765 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 260.97 181.24765 
+L 458.13 181.24765 
+Q 466.5 181.24765 466.5 173.672199 
+L 466.5 81.50421 
+Q 466.5 73.928759 458.13 73.928759 
+L 260.97 73.928759 
+Q 252.6 73.928759 252.6 81.50421 
+L 252.6 173.672199 
+Q 252.6 181.24765 260.97 181.24765 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 488.82 181.24765 
+L 685.98 181.24765 
+Q 694.35 181.24765 694.35 173.672199 
+L 694.35 81.50421 
+Q 694.35 73.928759 685.98 73.928759 
+L 488.82 73.928759 
+Q 480.45 73.928759 480.45 81.50421 
+L 480.45 173.672199 
+Q 480.45 181.24765 488.82 181.24765 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 33.12 304.34873 
+L 230.28 304.34873 
+Q 238.65 304.34873 238.65 296.773279 
+L 238.65 204.605291 
+Q 238.65 197.029839 230.28 197.029839 
+L 33.12 197.029839 
+Q 24.75 197.029839 24.75 204.605291 
+L 24.75 296.773279 
+Q 24.75 304.34873 33.12 304.34873 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 260.97 304.34873 
+L 458.13 304.34873 
+Q 466.5 304.34873 466.5 296.773279 
+L 466.5 204.605291 
+Q 466.5 197.029839 458.13 197.029839 
+L 260.97 197.029839 
+Q 252.6 197.029839 252.6 204.605291 
+L 252.6 296.773279 
+Q 252.6 304.34873 260.97 304.34873 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #fbe3ed; stroke: #ee7fac; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 488.82 304.34873 
+L 685.98 304.34873 
+Q 694.35 304.34873 694.35 296.773279 
+L 694.35 204.605291 
+Q 694.35 197.029839 685.98 197.029839 
+L 488.82 197.029839 
+Q 480.45 197.029839 480.45 204.605291 
+L 480.45 296.773279 
+Q 480.45 304.34873 488.82 304.34873 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 33.12 427.44981 
+L 230.28 427.44981 
+Q 238.65 427.44981 238.65 419.874359 
+L 238.65 327.706371 
+Q 238.65 320.13092 230.28 320.13092 
+L 33.12 320.13092 
+Q 24.75 320.13092 24.75 327.706371 
+L 24.75 419.874359 
+Q 24.75 427.44981 33.12 427.44981 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 260.97 427.44981 
+L 458.13 427.44981 
+Q 466.5 427.44981 466.5 419.874359 
+L 466.5 327.706371 
+Q 466.5 320.13092 458.13 320.13092 
+L 260.97 320.13092 
+Q 252.6 320.13092 252.6 327.706371 
+L 252.6 419.874359 
+Q 252.6 427.44981 260.97 427.44981 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 488.82 427.44981 
+L 685.98 427.44981 
+Q 694.35 427.44981 694.35 419.874359 
+L 694.35 327.706371 
+Q 694.35 320.13092 685.98 320.13092 
+L 488.82 320.13092 
+Q 480.45 320.13092 480.45 327.706371 
+L 480.45 419.874359 
+Q 480.45 427.44981 488.82 427.44981 
+z
+" clip-path="url(#p3a0b7e4a36)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="359.55" y="31.66697" transform="rotate(-0 359.55 31.66697)">E-marketing channels</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="359.55" y="51.605314" transform="rotate(-0 359.55 51.605314)">ways to promote and sell using the Internet</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="131.7" y="95.392537" transform="rotate(-0 131.7 95.392537)">SEO</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(86.228 127.409388)">rank higher in free</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(96.448328 139.172068)">Google results</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="131.7" y="164.834172" transform="rotate(-0 131.7 164.834172)">blogs, keywords, fast pages</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="359.55" y="95.392537" transform="rotate(-0 359.55 95.392537)">SEM / PPC ads</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(320.672328 127.409388)">pay per click on</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(333.050188 139.172068)">search ads</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="359.55" y="164.834172" transform="rotate(-0 359.55 164.834172)">Google Ads</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="587.4" y="95.392537" transform="rotate(-0 587.4 95.392537)">Social media</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(545.962078 127.409388)">posts, ads, reels,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(559.768594 139.172068)">community</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="587.4" y="164.834172" transform="rotate(-0 587.4 164.834172)">Instagram, Facebook, X</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="131.7" y="218.493618" transform="rotate(-0 131.7 218.493618)">E-mail marketing</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(84.591859 250.510469)">newsletters, offers,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(95.656672 262.273148)">cart reminders</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="131.7" y="287.935253" transform="rotate(-0 131.7 287.935253)">Mailchimp-style campaigns</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="359.55" y="218.493618" transform="rotate(-0 359.55 218.493618)">Content marketing</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(312.860656 250.510469)">useful content that</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(322.264828 262.273148)">attracts buyers</text>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="359.55" y="287.935253" transform="rotate(-0 359.55 287.935253)">tutorials, guides, videos</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="587.4" y="218.493618" transform="rotate(-0 587.4 218.493618)">Affiliate &amp; influencer</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(538.952781 250.510469)">others promote you</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(549.935672 262.273148)">for commission</text>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="587.4" y="287.935253" transform="rotate(-0 587.4 287.935253)">Amazon Associates, YouTubers</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="131.7" y="341.594698" transform="rotate(-0 131.7 341.594698)">Display / banner ads</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(85.892656 373.611549)">image &amp; video ads</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(89.076125 385.374229)">on websites/apps</text>
+   </g>
+   <g id="text_23">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="131.7" y="411.036333" transform="rotate(-0 131.7 411.036333)">ad networks</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="359.55" y="341.594698" transform="rotate(-0 359.55 341.594698)">Mobile / SMS / push</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(306.313031 373.611549)">messages on phones,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(311.386063 385.374229)">WhatsApp Business</text>
+   </g>
+   <g id="text_26">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="359.55" y="411.036333" transform="rotate(-0 359.55 411.036333)">app notifications</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="587.4" y="341.594698" transform="rotate(-0 587.4 341.594698)">Video &amp; live commerce</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(559.198203 373.611549)">demos, live</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(543.664437 385.374229)">shopping streams</text>
+   </g>
+   <g id="text_29">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="587.4" y="411.036333" transform="rotate(-0 587.4 411.036333)">YouTube, live sales</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3a0b7e4a36">
+   <rect x="10.8" y="10.8" width="697.5" height="432.432"/>
+  </clipPath>
+ </defs>
+</svg>

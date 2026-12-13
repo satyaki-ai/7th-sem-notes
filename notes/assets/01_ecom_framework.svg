@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="443.613952pt" viewBox="0 0 691.2 443.613952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:36:59.581867</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 443.613952 
+L 691.2 443.613952 
+L 691.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 45.6192 125.712 
+L 645.5808 125.712 
+Q 653.616 125.712 653.616 118.0512 
+L 653.616 75.9168 
+Q 653.616 68.256 645.5808 68.256 
+L 45.6192 68.256 
+Q 37.584 68.256 37.584 75.9168 
+L 37.584 118.0512 
+Q 37.584 125.712 45.6192 125.712 
+z
+" clip-path="url(#p6d453fb117)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 45.6192 419.376 
+L 116.5968 419.376 
+Q 124.632 419.376 124.632 411.7152 
+L 124.632 146.1408 
+Q 124.632 138.48 116.5968 138.48 
+L 45.6192 138.48 
+Q 37.584 138.48 37.584 146.1408 
+L 37.584 411.7152 
+Q 37.584 419.376 45.6192 419.376 
+z
+" clip-path="url(#p6d453fb117)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 574.6032 419.376 
+L 645.5808 419.376 
+Q 653.616 419.376 653.616 411.7152 
+L 653.616 146.1408 
+Q 653.616 138.48 645.5808 138.48 
+L 574.6032 138.48 
+Q 566.568 138.48 566.568 146.1408 
+L 566.568 411.7152 
+Q 566.568 419.376 574.6032 419.376 
+z
+" clip-path="url(#p6d453fb117)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 146.0592 208.704 
+L 545.1408 208.704 
+Q 553.176 208.704 553.176 201.0432 
+L 553.176 152.5248 
+Q 553.176 144.864 545.1408 144.864 
+L 146.0592 144.864 
+Q 138.024 144.864 138.024 152.5248 
+L 138.024 201.0432 
+Q 138.024 208.704 146.0592 208.704 
+z
+" clip-path="url(#p6d453fb117)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 146.0592 278.928 
+L 545.1408 278.928 
+Q 553.176 278.928 553.176 271.2672 
+L 553.176 222.7488 
+Q 553.176 215.088 545.1408 215.088 
+L 146.0592 215.088 
+Q 138.024 215.088 138.024 222.7488 
+L 138.024 271.2672 
+Q 138.024 278.928 146.0592 278.928 
+z
+" clip-path="url(#p6d453fb117)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 146.0592 349.152 
+L 545.1408 349.152 
+Q 553.176 349.152 553.176 341.4912 
+L 553.176 292.9728 
+Q 553.176 285.312 545.1408 285.312 
+L 146.0592 285.312 
+Q 138.024 285.312 138.024 292.9728 
+L 138.024 341.4912 
+Q 138.024 349.152 146.0592 349.152 
+z
+" clip-path="url(#p6d453fb117)" style="fill: #fbe3ed; stroke: #ee7fac; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 146.0592 419.376 
+L 545.1408 419.376 
+Q 553.176 419.376 553.176 411.7152 
+L 553.176 363.1968 
+Q 553.176 355.536 545.1408 355.536 
+L 146.0592 355.536 
+Q 138.024 355.536 138.024 363.1968 
+L 138.024 411.7152 
+Q 138.024 419.376 146.0592 419.376 
+z
+" clip-path="url(#p6d453fb117)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="345.6" y="31.773656" transform="rotate(-0 345.6 31.773656)">Generic framework of e-commerce</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="345.6" y="51.975159" transform="rotate(-0 345.6 51.975159)">(Kalakota &amp; Whinston: applications stand on 4 infrastructure layers + 2 pillars)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(240.9675 94.243336)">ELECTRONIC COMMERCE APPLICATIONS</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(47.043164 106.443844)">supply-chain mgmt · video on demand · remote banking · procurement · online marketing &amp; ads · home shopping</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(63.250969 232.567844)">PUBLIC</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(63.438469 245.067844)">POLICY</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(81.108 253.928)"/>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(69.015031 269.187375)">legal</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(62.757219 281.687375)">privacy</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(56.961906 294.187375)">cyber law</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(60.483 307.656125)">taxation</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(56.354875 319.156906)">consumer</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(55.565813 331.687375)">protection</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(581.713875 232.567844)">TECHNICAL</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(579.409969 245.067844)">STANDARDS</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(610.092 253.928)"/>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(582.259969 270.156125)">documents</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(590.128719 281.687375)">security</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(589.787312 295.156125)">network</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(587.091219 306.687375)">protocols</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(591.11075 319.562375)">(TCP/IP,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(581.920906 332.062375)">EDI, X.509)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(241.879688 174.262125)">Common business services infrastructure</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(189.182031 185.793375)">security · authentication · e-payment · directories / catalogues</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(217.297656 243.517375)">Messaging &amp; information distribution infrastructure</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(265.476562 256.986125)">EDI · e-mail · HTTP · file transfer</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(206.585156 313.741375)">Multimedia content &amp; network publishing infrastructure</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(243.957813 326.241375)">HTML · Java/JavaScript · World Wide Web</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(205.522656 383.965375)">Network infrastructure (the 'information superhighway')</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(202.925 397.041156)">telecom · cable TV · wireless · Internet · LAN / WAN / VAN</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="345.6" y="430.651842" transform="rotate(-0 345.6 430.651842)">Some Indian textbooks add a 5th layer: 'interfacing infrastructure' (databases, customers, applications).</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6d453fb117">
+   <rect x="10.8" y="10.8" width="669.6" height="421.344"/>
+  </clipPath>
+ </defs>
+</svg>

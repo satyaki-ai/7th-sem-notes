@@ -1,0 +1,15 @@
+flowchart LR
+  subgraph C[WAP client]
+    MB["Mobile phone / PDA<br/>with WAP micro-browser"]
+  end
+  subgraph G[WAP gateway / proxy]
+    EN["Encoders and decoders<br/>WML to binary WBXML"]
+    PA["Protocol adapter<br/>WSP to HTTP"]
+  end
+  subgraph S[Origin web server]
+    WS["Web server<br/>WML pages, CGI scripts,<br/>shop and bank applications"]
+  end
+  MB -- "1. Encoded request (WSP over wireless bearer)" --> PA
+  PA -- "2. HTTP request over Internet" --> WS
+  WS -- "3. WML content" --> EN
+  EN -- "4. Compact binary response" --> MB

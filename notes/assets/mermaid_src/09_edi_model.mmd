@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph BUY[Buyer side]
+    A1["Business application<br/>ERP creates PO<br/>(internal format)"] --> A2["EDI translator<br/>maps to X12 850 /<br/>EDIFACT ORDERS"]
+    A2 --> A3["Communication software<br/>adds envelope,<br/>encrypts, sends"]
+  end
+  A3 --> V[("VAN mailbox<br/>or Internet AS2")]
+  subgraph SUP[Supplier side]
+    B1["Communication software<br/>receives, removes<br/>envelope"] --> B2["EDI translator<br/>maps standard to<br/>internal format"]
+    B2 --> B3["Business application<br/>order entered<br/>automatically"]
+  end
+  V --> B1
+  B2 -. "997 functional<br/>acknowledgement" .-> V
+  V -.-> A3

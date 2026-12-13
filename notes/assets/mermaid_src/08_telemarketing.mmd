@@ -1,0 +1,7 @@
+flowchart LR
+  L["Lead list<br/>(consented customers)"] --> DL["Auto / predictive dialer<br/>in call center"]
+  DL --> AG["Agent pitch<br/>using script + CRM"]
+  AG --> Q{"Interested?"}
+  Q -- Yes --> OR["Take order / book<br/>demo / send link"]
+  Q -- No --> UP["Update CRM,<br/>respect DND"]
+  OR --> FU["Follow-up and<br/>delivery"]

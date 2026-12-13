@@ -1,0 +1,9 @@
+flowchart LR
+  C["Customer"] --> W["Web shop / app<br/>(front end)"]
+  W -- "order" --> I{{"Integration layer<br/>API / EAI / EDI"}}
+  I --> ERP[("ERP back end<br/>SD, MM, FI, PP")]
+  ERP -- "live stock, price" --> I
+  I -- "availability, order status" --> W
+  ERP --> WH["Warehouse and<br/>logistics"]
+  ERP --> SUP["Suppliers<br/>(EDI / portal)"]
+  WH -- "tracking" --> C

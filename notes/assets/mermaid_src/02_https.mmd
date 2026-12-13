@@ -1,0 +1,10 @@
+sequenceDiagram
+  participant B as Browser (customer)
+  participant S as Web server (shop)
+  B->>S: 1. Hello (supported ciphers)
+  S->>B: 2. Hello + digital certificate (server public key, signed by CA)
+  Note over B: 3. Verify certificate with CA public key
+  B->>S: 4. Key exchange (session key protected by public-key crypto)
+  Note over B,S: Both now share a secret session key
+  B->>S: 5. Encrypted order + card data (symmetric encryption)
+  S->>B: 6. Encrypted confirmation

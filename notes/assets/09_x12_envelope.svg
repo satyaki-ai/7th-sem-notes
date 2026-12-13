@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="663.3pt" height="409.68pt" viewBox="0 0 663.3 409.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:53:16.046830</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 409.68 
+L 663.3 409.68 
+L 663.3 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.468 380.101935 
+L 626.832 380.101935 
+Q 633.249 380.101935 633.249 373.842581 
+L 633.249 60.874839 
+Q 633.249 54.615484 626.832 54.615484 
+L 36.468 54.615484 
+Q 30.051 54.615484 30.051 60.874839 
+L 30.051 373.842581 
+Q 30.051 380.101935 36.468 380.101935 
+z
+" clip-path="url(#pd92a45379f)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 68.553 355.064516 
+L 594.747 355.064516 
+Q 601.164 355.064516 601.164 348.805161 
+L 601.164 117.209032 
+Q 601.164 110.949677 594.747 110.949677 
+L 68.553 110.949677 
+Q 62.136 110.949677 62.136 117.209032 
+L 62.136 348.805161 
+Q 62.136 355.064516 68.553 355.064516 
+z
+" clip-path="url(#pd92a45379f)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 100.638 330.027097 
+L 562.662 330.027097 
+Q 569.079 330.027097 569.079 323.767742 
+L 569.079 173.543226 
+Q 569.079 167.283871 562.662 167.283871 
+L 100.638 167.283871 
+Q 94.221 167.283871 94.221 173.543226 
+L 94.221 323.767742 
+Q 94.221 330.027097 100.638 330.027097 
+z
+" clip-path="url(#pd92a45379f)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 132.723 311.249032 
+L 530.577 311.249032 
+Q 536.994 311.249032 536.994 304.989677 
+L 536.994 248.655484 
+Q 536.994 242.396129 530.577 242.396129 
+L 132.723 242.396129 
+Q 126.306 242.396129 126.306 248.655484 
+L 126.306 304.989677 
+Q 126.306 311.249032 132.723 311.249032 
+z
+" clip-path="url(#pd92a45379f)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="331.65" y="31.586689" transform="rotate(-0 331.65 31.586689)">Structure of an EDI message (ANSI X12, with EDIFACT names)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(186.33225 76.385716)">INTERCHANGE envelope   ISA ... IEA   (EDIFACT: UNB ... UNZ)</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(217.50075 87.908341)">one 'envelope' from one sender to one receiver</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(196.79625 132.719534)">FUNCTIONAL GROUP   GS ... GE   (EDIFACT: UNG ... UNE)</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(196.63875 144.242159)">group of same-type documents, e.g. all purchase orders</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(175.25625 189.053728)">TRANSACTION SET / MESSAGE   ST ... SE   (EDIFACT: UNH ... UNT)</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(187.63425 200.576353)">one document, e.g. 850 Purchase Order (EDIFACT: ORDERS)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(208.34625 264.166736)">SEGMENTS (lines) made of DATA ELEMENTS (fields)</text>
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(192.588 275.688611)">BEG*00*SA*PO1234**20261213~   PO1*1*500*EA*2.50~</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd92a45379f">
+   <rect x="10.8" y="10.8" width="641.7" height="388.08"/>
+  </clipPath>
+ </defs>
+</svg>

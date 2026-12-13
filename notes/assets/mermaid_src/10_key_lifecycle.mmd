@@ -1,0 +1,7 @@
+flowchart LR
+  G["1. Generate<br/>strong random key"] --> D["2. Distribute<br/>securely (PKI, KDC,<br/>Diffie-Hellman)"]
+  D --> S["3. Store<br/>HSM, smart card,<br/>encrypted vault"]
+  S --> U["4. Use<br/>encrypt, sign"]
+  U --> R["5. Rotate / renew<br/>before expiry"]
+  R --> RV["6. Revoke<br/>if lost or stolen (CRL)"]
+  RV --> X["7. Destroy<br/>securely"]

@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph K1[Step 1: numbers]
+    direction TB
+    A["Pick two primes<br/>p = 3, q = 11"] --> B["n = p x q = 33"]
+    B --> C["phi(n) = (p-1)(q-1)<br/>= 2 x 10 = 20"]
+  end
+  subgraph K2[Step 2: keys]
+    direction TB
+    D["Choose e: gcd(e, 20) = 1<br/>e = 7"] --> E["Find d: e x d mod 20 = 1<br/>7 x 3 = 21, so d = 3"]
+    E --> F["Public (7, 33)<br/>Private (3, 33)"]
+  end
+  subgraph K3[Step 3: use]
+    direction TB
+    G["Encrypt M = 2<br/>C = 2^7 mod 33<br/>= 128 mod 33 = 29"] --> H["Decrypt C = 29<br/>M = 29^3 mod 33<br/>= 24389 mod 33 = 2"]
+  end
+  K1 --> K2
+  K2 --> K3

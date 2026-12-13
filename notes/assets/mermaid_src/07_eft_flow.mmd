@@ -1,0 +1,6 @@
+flowchart LR
+  P["Payer<br/>gives instruction<br/>(net banking / UPI app)"] --> PB["Payer's bank<br/>checks balance,<br/>debits account"]
+  PB --> SW["Central switch / clearing<br/>RBI for NEFT, RTGS<br/>NPCI for IMPS, UPI"]
+  SW --> BB["Beneficiary's bank<br/>credits account"]
+  BB --> R["Receiver<br/>gets SMS alert"]
+  SW -. "settlement between banks<br/>in RBI accounts" .-> PB

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="719.1pt" height="409.68pt" viewBox="0 0 719.1 409.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:53:15.618840</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 409.68 
+L 719.1 409.68 
+L 719.1 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.07 134 
+L 476.73 134 
+Q 485.1 134 485.1 126.608 
+L 485.1 73.632 
+Q 485.1 66.24 476.73 66.24 
+L 47.07 66.24 
+Q 38.7 66.24 38.7 73.632 
+L 38.7 126.608 
+Q 38.7 134 47.07 134 
+z
+" clip-path="url(#p17996b841d)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 47.07 209.768 
+L 476.73 209.768 
+Q 485.1 209.768 485.1 202.376 
+L 485.1 149.4 
+Q 485.1 142.008 476.73 142.008 
+L 47.07 142.008 
+Q 38.7 142.008 38.7 149.4 
+L 38.7 202.376 
+Q 38.7 209.768 47.07 209.768 
+z
+" clip-path="url(#p17996b841d)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 47.07 285.536 
+L 476.73 285.536 
+Q 485.1 285.536 485.1 278.144 
+L 485.1 225.168 
+Q 485.1 217.776 476.73 217.776 
+L 47.07 217.776 
+Q 38.7 217.776 38.7 225.168 
+L 38.7 278.144 
+Q 38.7 285.536 47.07 285.536 
+z
+" clip-path="url(#p17996b841d)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 47.07 361.304 
+L 476.73 361.304 
+Q 485.1 361.304 485.1 353.912 
+L 485.1 300.936 
+Q 485.1 293.544 476.73 293.544 
+L 47.07 293.544 
+Q 38.7 293.544 38.7 300.936 
+L 38.7 353.912 
+Q 38.7 361.304 47.07 361.304 
+z
+" clip-path="url(#p17996b841d)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 521.37 134 
+L 679.005 134 
+Q 687.375 134 687.375 126.608 
+L 687.375 73.632 
+Q 687.375 66.24 679.005 66.24 
+L 521.37 66.24 
+Q 513 66.24 513 73.632 
+L 513 126.608 
+Q 513 134 521.37 134 
+z
+" clip-path="url(#p17996b841d)" style="fill: #ffffff; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 487.099182 100.12 
+Q 499.048906 100.12 509.65699 100.12 
+" clip-path="url(#p17996b841d)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 503.25699 96.92 
+L 509.65699 100.12 
+L 503.25699 103.32 
+z
+" clip-path="url(#p17996b841d)" style="fill: #888888; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 521.37 209.768 
+L 679.005 209.768 
+Q 687.375 209.768 687.375 202.376 
+L 687.375 149.4 
+Q 687.375 142.008 679.005 142.008 
+L 521.37 142.008 
+Q 513 142.008 513 149.4 
+L 513 202.376 
+Q 513 209.768 521.37 209.768 
+z
+" clip-path="url(#p17996b841d)" style="fill: #ffffff; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 487.099182 175.888 
+Q 499.048906 175.888 509.65699 175.888 
+" clip-path="url(#p17996b841d)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 503.25699 172.688 
+L 509.65699 175.888 
+L 503.25699 179.088 
+z
+" clip-path="url(#p17996b841d)" style="fill: #888888; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 521.37 285.536 
+L 679.005 285.536 
+Q 687.375 285.536 687.375 278.144 
+L 687.375 225.168 
+Q 687.375 217.776 679.005 217.776 
+L 521.37 217.776 
+Q 513 217.776 513 225.168 
+L 513 278.144 
+Q 513 285.536 521.37 285.536 
+z
+" clip-path="url(#p17996b841d)" style="fill: #ffffff; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 487.099182 251.656 
+Q 499.048906 251.656 509.65699 251.656 
+" clip-path="url(#p17996b841d)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 503.25699 248.456 
+L 509.65699 251.656 
+L 503.25699 254.856 
+z
+" clip-path="url(#p17996b841d)" style="fill: #888888; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 521.37 361.304 
+L 679.005 361.304 
+Q 687.375 361.304 687.375 353.912 
+L 687.375 300.936 
+Q 687.375 293.544 679.005 293.544 
+L 521.37 293.544 
+Q 513 293.544 513 300.936 
+L 513 353.912 
+Q 513 361.304 521.37 361.304 
+z
+" clip-path="url(#p17996b841d)" style="fill: #ffffff; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 487.099182 327.424 
+Q 499.048906 327.424 509.65699 327.424 
+" clip-path="url(#p17996b841d)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 503.25699 324.224 
+L 509.65699 327.424 
+L 503.25699 330.624 
+z
+" clip-path="url(#p17996b841d)" style="fill: #888888; stroke: #888888; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="359.55" y="31.437656" transform="rotate(-0 359.55 31.437656)">EDI layered architecture</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="359.55" y="50.810359" transform="rotate(-0 359.55 50.810359)">(Kalakota &amp; Whinston) message goes DOWN the sender's layers and UP the receiver's</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(174.222156 90.574187)">1  EDI SEMANTIC (application) layer</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(106.455156 102.824187)">the business meaning: purchase order, invoice, shipping notice</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(145.523469 115.074187)">linked to the company's own applications (ERP)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(173.260531 166.342187)">2  EDI STANDARD (translation) layer</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(148.119703 179.541562)">converts the document into a standard format</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(150.844563 191.215047)">UN/EDIFACT · ANSI X12 · (earlier TDCC, GTDI)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(178.161297 242.110187)">3  EDI TRANSPORT (packing) layer</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(183.660781 254.360187)">packs the message for sending:</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(149.106594 266.983047)">e-mail (SMTP, X.400) · HTTP / AS2 · FTP / SFTP</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(192.845219 324.003187)">4  PHYSICAL (network) layer</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(110.238109 336.253187)">the actual network: Internet · VAN · dial-up lines · leased lines</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.528312 97.774656)">'Order 500 bolts</text>
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.788422 108.498719)">from Supplier X'</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(560.162625 173.460555)">ST*850 ... BEG ...</text>
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(559.925039 185.085555)">PO1*1*500*EA ...</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(566.915297 248.409719)">wrapped in an</text>
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(549.696492 260.034719)">AS2 / e-mail message</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.937367 324.935523)">sent over a VAN</text>
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(566.37982 336.703656)">or the Internet</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="359.55" y="390.390047" transform="rotate(-0 359.55 390.390047)">Mnemonic (top to bottom): 'Smart Students Take Physics'  =  Semantic, Standard, Transport, Physical</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p17996b841d">
+   <rect x="10.8" y="10.8" width="697.5" height="388.08"/>
+  </clipPath>
+ </defs>
+</svg>

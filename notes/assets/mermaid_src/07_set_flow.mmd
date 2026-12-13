@@ -1,0 +1,20 @@
+sequenceDiagram
+  autonumber
+  participant CA as Certificate Authority
+  participant C as Cardholder (wallet)
+  participant M as Merchant
+  participant PG as Payment gateway
+  participant B as Issuer / Acquirer banks
+  CA-->>C: Cardholder certificate
+  CA-->>M: Merchant certificates
+  C->>M: Purchase initiate request
+  M-->>C: Merchant + gateway certificates
+  C->>M: OI + encrypted PI + dual signature
+  Note over M: Merchant verifies DS on OI, cannot read PI
+  M->>PG: Authorisation request (forwards encrypted PI)
+  PG->>B: Check card and funds
+  B-->>PG: Approved
+  PG-->>M: Authorisation response
+  M-->>C: Purchase response (order confirmed)
+  M->>PG: Capture request (claim the money)
+  PG-->>M: Capture response

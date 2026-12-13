@@ -1,0 +1,13 @@
+# Python junk
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Uncomment the next line if you do NOT want to upload the question-paper / syllabus PDFs
+# *.pdf

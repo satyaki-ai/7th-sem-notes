@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="387.504pt" viewBox="0 0 691.2 387.504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:53:15.892120</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 387.504 
+L 691.2 387.504 
+L 691.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 239.8032 285.228 
+L 451.3968 285.228 
+Q 459.432 285.228 459.432 277.3872 
+L 459.432 123.1848 
+Q 459.432 115.344 451.3968 115.344 
+L 239.8032 115.344 
+Q 231.768 115.344 231.768 123.1848 
+L 231.768 277.3872 
+Q 231.768 285.228 239.8032 285.228 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 256.5432 252.558 
+L 300.7368 252.558 
+Q 308.772 252.558 308.772 244.7172 
+L 308.772 195.0588 
+Q 308.772 187.218 300.7368 187.218 
+L 256.5432 187.218 
+Q 248.508 187.218 248.508 195.0588 
+L 248.508 244.7172 
+Q 248.508 252.558 256.5432 252.558 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #ffffff; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 326.8512 252.558 
+L 371.0448 252.558 
+Q 379.08 252.558 379.08 244.7172 
+L 379.08 195.0588 
+Q 379.08 187.218 371.0448 187.218 
+L 326.8512 187.218 
+Q 318.816 187.218 318.816 195.0588 
+L 318.816 244.7172 
+Q 318.816 252.558 326.8512 252.558 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #ffffff; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 397.1592 252.558 
+L 441.3528 252.558 
+Q 449.388 252.558 449.388 244.7172 
+L 449.388 195.0588 
+Q 449.388 187.218 441.3528 187.218 
+L 397.1592 187.218 
+Q 389.124 187.218 389.124 195.0588 
+L 389.124 244.7172 
+Q 389.124 252.558 397.1592 252.558 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #ffffff; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 38.9232 167.616 
+L 156.7728 167.616 
+Q 164.808 167.616 164.808 159.7752 
+L 164.808 110.1168 
+Q 164.808 102.276 156.7728 102.276 
+L 38.9232 102.276 
+Q 30.888 102.276 30.888 110.1168 
+L 30.888 159.7752 
+Q 30.888 167.616 38.9232 167.616 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 534.4272 154.548 
+L 652.2768 154.548 
+Q 660.312 154.548 660.312 146.7072 
+L 660.312 103.5828 
+Q 660.312 95.742 652.2768 95.742 
+L 534.4272 95.742 
+Q 526.392 95.742 526.392 103.5828 
+L 526.392 146.7072 
+Q 526.392 154.548 534.4272 154.548 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 534.4272 291.762 
+L 652.2768 291.762 
+Q 660.312 291.762 660.312 283.9212 
+L 660.312 240.7968 
+Q 660.312 232.956 652.2768 232.956 
+L 534.4272 232.956 
+Q 526.392 232.956 526.392 240.7968 
+L 526.392 283.9212 
+Q 526.392 291.762 534.4272 291.762 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 38.9232 311.364 
+L 156.7728 311.364 
+Q 164.808 311.364 164.808 303.5232 
+L 164.808 253.8648 
+Q 164.808 246.024 156.7728 246.024 
+L 38.9232 246.024 
+Q 30.888 246.024 30.888 253.8648 
+L 30.888 303.5232 
+Q 30.888 311.364 38.9232 311.364 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 166.602155 135.821374 
+Q 198.288172 151.281084 228.165523 165.85834 
+" clip-path="url(#pa0943a950d)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 223.816812 160.176024 
+L 228.165523 165.85834 
+L 221.010443 165.927919 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 461.226155 160.206626 
+Q 492.912172 144.746916 522.789523 130.16966 
+" clip-path="url(#pa0943a950d)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 515.634443 130.100081 
+L 522.789523 130.16966 
+L 518.440812 135.851976 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 463.109662 234.570909 
+Q 492.913295 247.658069 522.716927 260.745228 
+" clip-path="url(#pa0943a950d)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 467.683008 240.074046 
+L 463.109662 234.570909 
+L 470.256179 234.214115 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 518.143582 255.242091 
+L 522.716927 260.745228 
+L 515.570411 261.102022 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 168.410822 276.936172 
+Q 198.288172 262.358916 228.165523 247.78166 
+" clip-path="url(#pa0943a950d)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 175.565901 277.005751 
+L 168.410822 276.936172 
+L 172.759533 271.253856 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 221.010443 247.712081 
+L 228.165523 247.78166 
+L 223.816812 253.463976 
+z
+" clip-path="url(#pa0943a950d)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="345.6" y="31.998656" transform="rotate(-0 345.6 31.998656)">Value-added network (VAN): the EDI post office</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="345.6" y="138.213" transform="rotate(-0 345.6 138.213)">VAN provider</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(262.132031 217.719188)">Mailbox</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(261.698 227.503703)">Buyer A</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(332.440031 217.719188)">Mailbox</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(326.913859 227.636063)">Supplier B</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(402.748031 217.719188)">Mailbox</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(397.169453 227.636063)">Supplier C</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="345.6" y="272.16" transform="rotate(-0 345.6 272.16)">store &amp; forward · translation · audit trail · security</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(78.148 131.301469)">Buyer A</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(70.777687 144.335844)">(sends PO)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="593.352" y="127.904375" transform="rotate(-0 593.352 127.904375)">Supplier B</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="593.352" y="265.118375" transform="rotate(-0 593.352 265.118375)">Supplier C</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(79.731281 269.788922)">Buyer D</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(64.799016 281.519859)">(different VAN:</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(67.767609 292.769859)">interconnect)</text>
+   </g>
+   <g id="text_11">
+    <g id="patch_14">
+     <path d="M 173.996945 150.090571 
+L 222.579055 150.090571 
+Q 224.479055 150.090571 224.479055 148.190571 
+L 224.479055 138.689829 
+Q 224.479055 136.789829 222.579055 136.789829 
+L 173.996945 136.789829 
+Q 172.096945 136.789829 172.096945 138.689829 
+L 172.096945 148.190571 
+Q 172.096945 150.090571 173.996945 150.090571 
+z
+" style="fill: #ffffff; opacity: 0.9"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="198.288" y="145.908345" transform="rotate(-0 198.288 145.908345)">upload PO</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_15">
+     <path d="M 475.679148 143.556571 
+L 510.144852 143.556571 
+Q 512.044852 143.556571 512.044852 141.656571 
+L 512.044852 132.155829 
+Q 512.044852 130.255829 510.144852 130.255829 
+L 475.679148 130.255829 
+Q 473.779148 130.255829 473.779148 132.155829 
+L 473.779148 141.656571 
+Q 473.779148 143.556571 475.679148 143.556571 
+z
+" style="fill: #ffffff; opacity: 0.9"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="492.912" y="139.374345" transform="rotate(-0 492.912 139.374345)">pick up</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="345.6" y="340.046086" transform="rotate(-0 345.6 340.046086)">Partners don't need direct links: each connects once to the VAN, like a post office with private letter-boxes.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa0943a950d">
+   <rect x="10.8" y="10.8" width="669.6" height="365.904"/>
+  </clipPath>
+ </defs>
+</svg>

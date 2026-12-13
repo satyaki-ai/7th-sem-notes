@@ -1,0 +1,21 @@
+sequenceDiagram
+  autonumber
+  participant C as Customer (cardholder)
+  participant M as Merchant website
+  participant G as Payment gateway
+  participant A as Acquirer (merchant's bank)
+  participant N as Card network (Visa / RuPay)
+  participant I as Issuer (customer's bank)
+  C->>M: Checkout, enter card details
+  M->>G: Send encrypted card data + amount
+  G->>A: Authorisation request
+  A->>N: Forward request
+  N->>I: Forward to card's bank
+  I->>C: OTP / 3-D Secure check
+  C->>I: Enter OTP
+  I-->>N: Approved (funds blocked)
+  N-->>A: Approved
+  A-->>G: Approved
+  G-->>M: Payment success
+  M-->>C: Order confirmed
+  Note over A,I: Later: clearing and settlement. Issuer pays acquirer, merchant gets money minus MDR fee

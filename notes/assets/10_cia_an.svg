@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="635.4pt" height="387.504pt" viewBox="0 0 635.4 387.504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:56:20.435294</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 387.504 
+L 635.4 387.504 
+L 635.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.7176 193.752 
+L 199.8504 193.752 
+Q 207.216 193.752 207.216 186.181572 
+L 207.216 81.457324 
+Q 207.216 73.886897 199.8504 73.886897 
+L 42.7176 73.886897 
+Q 35.352 73.886897 35.352 81.457324 
+L 35.352 186.181572 
+Q 35.352 193.752 42.7176 193.752 
+z
+" clip-path="url(#p71512ee02f)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 239.1336 193.752 
+L 396.2664 193.752 
+Q 403.632 193.752 403.632 186.181572 
+L 403.632 81.457324 
+Q 403.632 73.886897 396.2664 73.886897 
+L 239.1336 73.886897 
+Q 231.768 73.886897 231.768 81.457324 
+L 231.768 186.181572 
+Q 231.768 193.752 239.1336 193.752 
+z
+" clip-path="url(#p71512ee02f)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 435.5496 193.752 
+L 592.6824 193.752 
+Q 600.048 193.752 600.048 186.181572 
+L 600.048 81.457324 
+Q 600.048 73.886897 592.6824 73.886897 
+L 435.5496 73.886897 
+Q 428.184 73.886897 428.184 81.457324 
+L 428.184 186.181572 
+Q 428.184 193.752 435.5496 193.752 
+z
+" clip-path="url(#p71512ee02f)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 140.9256 338.851862 
+L 298.0584 338.851862 
+Q 305.424 338.851862 305.424 331.281434 
+L 305.424 226.557186 
+Q 305.424 218.986759 298.0584 218.986759 
+L 140.9256 218.986759 
+Q 133.56 218.986759 133.56 226.557186 
+L 133.56 331.281434 
+Q 133.56 338.851862 140.9256 338.851862 
+z
+" clip-path="url(#p71512ee02f)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 337.3416 338.851862 
+L 494.4744 338.851862 
+Q 501.84 338.851862 501.84 331.281434 
+L 501.84 226.557186 
+Q 501.84 218.986759 494.4744 218.986759 
+L 337.3416 218.986759 
+Q 329.976 218.986759 329.976 226.557186 
+L 329.976 331.281434 
+Q 329.976 338.851862 337.3416 338.851862 
+z
+" clip-path="url(#p71512ee02f)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="317.7" y="31.660691" transform="rotate(-0 317.7 31.660691)">Security services for e-commerce: CIA + AN</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="317.7" y="51.583546" transform="rotate(-0 317.7 51.583546)">mnemonic: 'CIA AgeNts protect online shops'</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="121.284" y="102.276" transform="rotate(-0 121.284 102.276)">Confidentiality</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(49.979125 148.75933)">only the right person can read</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(41.210688 161.91933)">→ encryption (TLS, DES/AES, RSA)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="317.7" y="102.276" transform="rotate(-0 317.7 102.276)">Integrity</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(248.593109 148.75933)">data not changed on the way</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(234.297031 161.91933)">→ hash (SHA-256), digital signature</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="514.116" y="102.276" transform="rotate(-0 514.116 102.276)">Availability</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(457.009531 149.669955)">site works when needed</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(431.602359 161.91933)">→ backups, anti-DDoS, redundancy</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="219.492" y="247.375862" transform="rotate(-0 219.492 247.375862)">Authentication</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(166.291672 293.859192)">you are who you claim</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(147.753844 307.019192)">→ passwords, OTP, certificates</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="415.908" y="247.375862" transform="rotate(-0 415.908 247.375862)">Non-repudiation</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(353.5155 293.859192)">sender can't deny sending</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(341.594391 307.019192)">→ digital signature + certificate</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p71512ee02f">
+   <rect x="10.8" y="10.8" width="613.8" height="365.904"/>
+  </clipPath>
+ </defs>
+</svg>

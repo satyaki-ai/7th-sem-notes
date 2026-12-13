@@ -1,0 +1,8 @@
+flowchart LR
+  D["Design team<br/>(India)"] --> R[("Shared CAD model +<br/>PDM / PLM repository<br/>version control")]
+  E["Engineering team<br/>(Germany)"] --> R
+  S["Supplier<br/>(parts maker)"] --> R
+  R --> V["Review and<br/>simulation"]
+  V --> A{"Approved?"}
+  A -- "No: change request" --> R
+  A -- Yes --> M["Release to<br/>manufacturing"]

@@ -1,0 +1,9 @@
+flowchart TB
+  U["Mobile user<br/>smartphone / tablet"] --> N["Network operator<br/>Jio, Airtel, Vi: 4G/5G"]
+  U --> OS["Platform<br/>Android / iOS, app stores"]
+  N --> M["Merchant app / site<br/>Flipkart, Swiggy, IRCTC"]
+  OS --> M
+  M --> P["Payment providers<br/>UPI apps, wallets, banks, NPCI"]
+  M --> L["Logistics<br/>couriers, delivery agents"]
+  M --> C["Content and ads<br/>Google, Meta"]
+  P --> R["Regulators<br/>RBI, TRAI, MeitY"]

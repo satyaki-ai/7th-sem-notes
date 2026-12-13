@@ -1,0 +1,15 @@
+flowchart LR
+  subgraph T[Traditional commerce]
+    direction TB
+    t1[Customer travels to shop] --> t2[Sees goods physically]
+    t2 --> t3[Pays cash or card at counter]
+    t3 --> t4[Carries goods home]
+  end
+  subgraph E[E-commerce]
+    direction TB
+    e1[Customer opens app or website] --> e2[Searches catalogue and reviews]
+    e2 --> e3[Pays online via UPI card or wallet]
+    e3 --> e4[Order goes to warehouse]
+    e4 --> e5[Courier delivers to home]
+  end
+  T -. moves online .-> E

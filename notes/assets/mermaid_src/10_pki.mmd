@@ -1,0 +1,7 @@
+flowchart TB
+  ROOT["Root CA<br/>Root Certifying Authority of India<br/>(run by the CCA under IT Act)"] --> CA1["Licensed CA<br/>e.g. eMudhra"]
+  ROOT --> CA2["Licensed CA<br/>e.g. (n)Code Solutions"]
+  CA1 --> RA["Registration Authority (RA)<br/>verifies identity: KYC, documents"]
+  RA --> U1["User / company<br/>gets Digital Signature Certificate"]
+  CA2 --> U2["Website / server<br/>gets SSL/TLS certificate"]
+  CA1 -.-> CRL["Repository + CRL / OCSP<br/>list of revoked certificates"]

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="764.521406pt" height="387.504pt" viewBox="0 0 764.521406 387.504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:44:53.966835</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 387.504 
+L 764.521406 387.504 
+L 764.521406 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 221.472 260.28 
+C 246.466862 260.28 270.441364 250.349436 288.1154 232.6754 
+C 305.789436 215.001364 315.72 191.026862 315.72 166.032 
+C 315.72 141.037138 305.789436 117.062636 288.1154 99.3886 
+C 270.441364 81.714564 246.466862 71.784 221.472 71.784 
+C 196.477138 71.784 172.502636 81.714564 154.8286 99.3886 
+C 137.154564 117.062636 127.224 141.037138 127.224 166.032 
+C 127.224 191.026862 137.154564 215.001364 154.8286 232.6754 
+C 172.502636 250.349436 196.477138 260.28 221.472 260.28 
+z
+" clip-path="url(#p4e8e55a5bd)" style="fill: #257de0; opacity: 0.18; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 354.528 260.28 
+C 379.522862 260.28 403.497364 250.349436 421.1714 232.6754 
+C 438.845436 215.001364 448.776 191.026862 448.776 166.032 
+C 448.776 141.037138 438.845436 117.062636 421.1714 99.3886 
+C 403.497364 81.714564 379.522862 71.784 354.528 71.784 
+C 329.533138 71.784 305.558636 81.714564 287.8846 99.3886 
+C 270.210564 117.062636 260.28 141.037138 260.28 166.032 
+C 260.28 191.026862 270.210564 215.001364 287.8846 232.6754 
+C 305.558636 250.349436 329.533138 260.28 354.528 260.28 
+z
+" clip-path="url(#p4e8e55a5bd)" style="fill: #008a17; opacity: 0.18; stroke: #008a17; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 288 371.16 
+C 312.994862 371.16 336.969364 361.229436 354.6434 343.5554 
+C 372.317436 325.881364 382.248 301.906862 382.248 276.912 
+C 382.248 251.917138 372.317436 227.942636 354.6434 210.2686 
+C 336.969364 192.594564 312.994862 182.664 288 182.664 
+C 263.005138 182.664 239.030636 192.594564 221.3566 210.2686 
+C 203.682564 227.942636 193.752 251.917138 193.752 276.912 
+C 193.752 301.906862 203.682564 325.881364 221.3566 343.5554 
+C 239.030636 361.229436 263.005138 371.16 288 371.16 
+z
+" clip-path="url(#p4e8e55a5bd)" style="fill: #f47230; opacity: 0.18; stroke: #f47230; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(179.52805 139.081148)">TELECOM</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(162.956097 151.684019)">phone, mobile,</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(175.11805 164.28689)">broadband</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(321.834176 139.081558)">COMPUTING / IT</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(328.032457 151.683609)">PCs, Internet,</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(322.927653 164.28648)">software, cloud</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(232.728164 298.748348)">MEDIA &amp; CONTENT</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(238.853437 311.351219)">TV, radio, music,</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(257.742773 323.95409)">news, film</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #ec4647" transform="translate(264.844219 198.494514)">DIGITAL</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #ec4647" transform="translate(243.869648 211.096564)">CONVERGENCE</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="315.72" y="21.888" transform="rotate(-0 315.72 21.888)">Convergence: three industries meet in one digital, IP-based world</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_5">
+     <path d="M 454.32 354.826 
+L 753.721406 354.826 
+Q 758.471406 354.826 758.471406 350.076 
+L 758.471406 270.276 
+Q 758.471406 265.526 753.721406 265.526 
+L 454.32 265.526 
+Q 449.57 265.526 449.57 270.276 
+L 449.57 350.076 
+Q 449.57 354.826 454.32 354.826 
+z
+" style="fill: #eeeeee; stroke: #999999; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(454.32 279.401195)">Types</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(454.32 292.847406)">1 Network/technology: voice + data + video on one IP network</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(454.32 306.147406)">2 Device: smartphone = phone + camera + TV + wallet</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(454.32 319.447406)">3 Content/media: same show on TV, web, app</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(454.32 332.747406)">4 Industry/market: telecom firm sells TV, music, shopping</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(454.32 346.047406)">5 Service: triple/quadruple-play bundles</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4e8e55a5bd">
+   <rect x="10.8" y="10.8" width="609.84" height="365.904"/>
+  </clipPath>
+ </defs>
+</svg>

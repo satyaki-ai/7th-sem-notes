@@ -1,0 +1,8 @@
+flowchart LR
+  O["Online order<br/>placed"] --> W["Warehouse (WMS)<br/>pick, pack, label"]
+  W --> T["Transport (TMS)<br/>route, carrier, hub"]
+  T --> L["Last-mile delivery<br/>agent with handheld"]
+  L --> C["Customer<br/>OTP, COD or prepaid"]
+  C -. "return request" .-> R["Reverse logistics<br/>pickup, refund"]
+  R -.-> W
+  T -. "GPS / barcode tracking<br/>SMS updates" .-> C

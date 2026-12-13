@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph P[PLAN]
+    direction TB
+    A["1. Pre-evaluation<br/>screening"] --> B["2. Package<br/>evaluation"]
+    B --> C["3. Project<br/>planning"]
+    C --> D["4. Gap analysis<br/>As-Is vs To-Be"]
+  end
+  subgraph BUILD[BUILD]
+    direction TB
+    E["5. Re-engineering<br/>(BPR)"] --> F["6. Configuration /<br/>customisation"]
+    F --> G["7. Team<br/>training"]
+    G --> H["8. Testing"]
+  end
+  subgraph RUN[RUN]
+    direction TB
+    I["9. Going live<br/>data migration"] --> J["10. End-user<br/>training"]
+    J --> K["11. Post-implementation<br/>support, upgrades"]
+  end
+  P --> BUILD
+  BUILD --> RUN

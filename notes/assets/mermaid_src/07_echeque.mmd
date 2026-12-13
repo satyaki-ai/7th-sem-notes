@@ -1,0 +1,17 @@
+sequenceDiagram
+  autonumber
+  participant P as Payer (buyer)
+  participant Q as Payee (seller)
+  participant PB as Payee's bank
+  participant CH as Clearing house (ACH)
+  participant YB as Payer's bank
+  Note over P: Write e-cheque, sign with private key + attach certificate
+  P->>Q: Send e-cheque (e-mail / web)
+  Note over Q: Verify signature, endorse with own digital signature
+  Q->>PB: Deposit endorsed e-cheque
+  PB->>CH: Send for clearing
+  CH->>YB: Present e-cheque
+  Note over YB: Verify signatures, check funds, debit payer
+  YB-->>CH: Settle amount
+  CH-->>PB: Funds
+  PB-->>Q: Credit payee account

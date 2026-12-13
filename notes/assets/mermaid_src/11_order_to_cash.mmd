@@ -1,0 +1,8 @@
+flowchart LR
+  A["SD: sales order<br/>from customer"] --> B["MM: check stock /<br/>buy raw material"]
+  B --> C["PP: plan and<br/>produce goods"]
+  C --> D["QM: final<br/>inspection"]
+  D --> E["SD: deliver<br/>and bill"]
+  E --> F["FI: post invoice,<br/>receive payment"]
+  P["PM: keeps machines<br/>running"] -.-> C
+  H["HR: staff and<br/>payroll costs"] -.-> F

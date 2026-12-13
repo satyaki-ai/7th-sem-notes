@@ -1,0 +1,13 @@
+sequenceDiagram
+  autonumber
+  participant U as Payer (PhonePe app)
+  participant PSP as Payer PSP bank
+  participant N as NPCI UPI switch
+  participant RB as Payee bank
+  U->>PSP: Pay 500 to shop@okaxis, enter UPI PIN
+  PSP->>N: Debit-credit request
+  N->>PSP: Debit payer account
+  PSP-->>N: Debited
+  N->>RB: Credit payee account
+  RB-->>N: Credited
+  N-->>U: Success, both get SMS

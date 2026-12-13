@@ -1,0 +1,17 @@
+sequenceDiagram
+  autonumber
+  participant C as Customer (e-wallet)
+  participant B as E-cash bank (mint)
+  participant M as Merchant
+  C->>B: Open account, get wallet software and bank public key
+  Note over C: Create coins with random serial numbers, then BLIND them
+  C->>B: Withdrawal request with blinded coins
+  Note over B: Sign blinded coins with private key, debit customer account
+  B-->>C: Return signed blinded coins
+  Note over C: UNBLIND: coins now carry a valid bank signature, store in wallet
+  C->>M: Pay: send coins (encrypted) for the purchase
+  Note over M: Verify bank signature with bank public key
+  M->>B: Deposit coins
+  Note over B: Check serial numbers in spent-coin database (double spending?)
+  B-->>M: Valid: credit merchant account, mark coins spent
+  M-->>C: Deliver goods / receipt
