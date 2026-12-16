@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="802.8pt" height="376.416pt" viewBox="0 0 802.8 376.416" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:16:15.867949</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 376.416 
+L 802.8 376.416 
+L 802.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.26 328.910897 
+L 192.24 328.910897 
+Q 199.8 328.910897 199.8 321.569876 
+L 199.8 201.666538 
+Q 199.8 194.325517 192.24 194.325517 
+L 37.26 194.325517 
+Q 29.7 194.325517 29.7 201.666538 
+L 29.7 321.569876 
+Q 29.7 328.910897 37.26 328.910897 
+z
+" clip-path="url(#pb21bedf11e)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 200.520978 259.751289 
+Q 209.250437 237.147007 217.335452 216.211464 
+" clip-path="url(#pb21bedf11e)" style="fill: none; stroke: #444444; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 212.044687 221.028912 
+L 217.335452 216.211464 
+L 218.014951 223.334545 
+z
+" clip-path="url(#pb21bedf11e)" style="fill: #444444; stroke: #444444; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 226.26 279.970759 
+L 381.24 279.970759 
+Q 388.8 279.970759 388.8 272.629738 
+L 388.8 152.7264 
+Q 388.8 145.385379 381.24 145.385379 
+L 226.26 145.385379 
+Q 218.7 145.385379 218.7 152.7264 
+L 218.7 272.629738 
+Q 218.7 279.970759 226.26 279.970759 
+z
+" clip-path="url(#pb21bedf11e)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 389.520978 210.811151 
+Q 398.250437 188.206869 406.335452 167.271326 
+" clip-path="url(#pb21bedf11e)" style="fill: none; stroke: #444444; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 401.044687 172.088774 
+L 406.335452 167.271326 
+L 407.014951 174.394407 
+z
+" clip-path="url(#pb21bedf11e)" style="fill: #444444; stroke: #444444; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 415.26 231.030621 
+L 570.24 231.030621 
+Q 577.8 231.030621 577.8 223.6896 
+L 577.8 103.786262 
+Q 577.8 96.445241 570.24 96.445241 
+L 415.26 96.445241 
+Q 407.7 96.445241 407.7 103.786262 
+L 407.7 223.6896 
+Q 407.7 231.030621 415.26 231.030621 
+z
+" clip-path="url(#pb21bedf11e)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 578.520978 161.871013 
+Q 587.250437 139.266731 595.335452 118.331188 
+" clip-path="url(#pb21bedf11e)" style="fill: none; stroke: #444444; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 590.044687 123.148636 
+L 595.335452 118.331188 
+L 596.014951 125.454269 
+z
+" clip-path="url(#pb21bedf11e)" style="fill: #444444; stroke: #444444; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 604.26 182.090483 
+L 759.24 182.090483 
+Q 766.8 182.090483 766.8 174.749462 
+L 766.8 54.846124 
+Q 766.8 47.505103 759.24 47.505103 
+L 604.26 47.505103 
+Q 596.7 47.505103 596.7 54.846124 
+L 596.7 174.749462 
+Q 596.7 182.090483 604.26 182.090483 
+z
+" clip-path="url(#pb21bedf11e)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="401.4" y="31.373932" transform="rotate(-0 401.4 31.373932)">Evolving sensors: from a plain sensor to an intelligent sensor</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="401.4" y="50.589449" transform="rotate(-0 401.4 50.589449)">each generation moves more 'brain' closer to the sensing element</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="114.75" y="220.118169" transform="rotate(-0 114.75 220.118169)">1  Conventional sensor</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(67.792812 258.518236)">sensing element only;</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(63.453164 268.720561)">analog output; separate</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(60.86 278.922885)">amplifier, ADC, computer</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(67.027211 306.646527)">thermistor, strain gauge</text>
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(94.991977 316.12807)">(1950s →)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="303.75" y="171.177648" transform="rotate(-0 303.75 171.177648)">2  Smart sensor</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(245.493789 209.578098)">+ signal conditioning, ADC,</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(250.543984 219.780423)">microcontroller, self-test,</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(261.219453 229.982747)">digital output, TEDS</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(269.001727 257.70608)">IEEE 1451, digital</text>
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(250.948375 267.188241)">humidity sensor (1990s →)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'" transform="translate(427.91075 116.356936)">3  Networked / wireless</text>
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'" transform="translate(456.529812 128.11885)">smart sensor</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(442.985156 160.638292)">+ radio, protocol stack,</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(448.442422 170.839953)">power management,</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(447.899219 181.042277)">mesh / star networks</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(446.668313 208.766251)">WSN nodes, BLE / LoRa</text>
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(456.588984 218.247794)">sensors (2000s →)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="681.75" y="73.297755" transform="rotate(-0 681.75 73.297755)">4  Intelligent (AI) sensor</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(621.350859 111.697823)">+ on-chip ML, sensor fusion,</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(631.39082 121.900147)">self-calibration, decides</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(647.345586 132.102471)">locally (edge AI)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(637.963016 159.825805)">LSM6DSOX MLC, Sony</text>
+    <text style="font-style: italic; font-size: 7.9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(647.975648 169.307348)">IMX500 (2019 →)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #ec4647" transform="translate(61.2 85.162671)">more intelligence, less data sent,</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #ec4647" transform="translate(61.2 96.445241)">lower power per decision →</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb21bedf11e">
+   <rect x="10.8" y="10.8" width="781.2" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

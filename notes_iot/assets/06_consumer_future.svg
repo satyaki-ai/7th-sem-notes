@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="442.944pt" viewBox="0 0 774.9 442.944" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:16:19.396922</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 442.944 
+L 774.9 442.944 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.9056 176.877197 
+L 247.8384 176.877197 
+Q 256.878 176.877197 256.878 169.495988 
+L 256.878 79.691282 
+Q 256.878 72.310073 247.8384 72.310073 
+L 34.9056 72.310073 
+Q 25.866 72.310073 25.866 79.691282 
+L 25.866 169.495988 
+Q 25.866 176.877197 34.9056 176.877197 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 280.9836 176.877197 
+L 493.9164 176.877197 
+Q 502.956 176.877197 502.956 169.495988 
+L 502.956 79.691282 
+Q 502.956 72.310073 493.9164 72.310073 
+L 280.9836 72.310073 
+Q 271.944 72.310073 271.944 79.691282 
+L 271.944 169.495988 
+Q 271.944 176.877197 280.9836 176.877197 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 527.0616 176.877197 
+L 739.9944 176.877197 
+Q 749.034 176.877197 749.034 169.495988 
+L 749.034 79.691282 
+Q 749.034 72.310073 739.9944 72.310073 
+L 527.0616 72.310073 
+Q 518.022 72.310073 518.022 79.691282 
+L 518.022 169.495988 
+Q 518.022 176.877197 527.0616 176.877197 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 34.9056 296.821839 
+L 247.8384 296.821839 
+Q 256.878 296.821839 256.878 289.440631 
+L 256.878 199.635924 
+Q 256.878 192.254715 247.8384 192.254715 
+L 34.9056 192.254715 
+Q 25.866 192.254715 25.866 199.635924 
+L 25.866 289.440631 
+Q 25.866 296.821839 34.9056 296.821839 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.9836 296.821839 
+L 493.9164 296.821839 
+Q 502.956 296.821839 502.956 289.440631 
+L 502.956 199.635924 
+Q 502.956 192.254715 493.9164 192.254715 
+L 280.9836 192.254715 
+Q 271.944 192.254715 271.944 199.635924 
+L 271.944 289.440631 
+Q 271.944 296.821839 280.9836 296.821839 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 527.0616 296.821839 
+L 739.9944 296.821839 
+Q 749.034 296.821839 749.034 289.440631 
+L 749.034 199.635924 
+Q 749.034 192.254715 739.9944 192.254715 
+L 527.0616 192.254715 
+Q 518.022 192.254715 518.022 199.635924 
+L 518.022 289.440631 
+Q 518.022 296.821839 527.0616 296.821839 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.9056 416.766482 
+L 247.8384 416.766482 
+Q 256.878 416.766482 256.878 409.385273 
+L 256.878 319.580566 
+Q 256.878 312.199358 247.8384 312.199358 
+L 34.9056 312.199358 
+Q 25.866 312.199358 25.866 319.580566 
+L 25.866 409.385273 
+Q 25.866 416.766482 34.9056 416.766482 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 280.9836 416.766482 
+L 493.9164 416.766482 
+Q 502.956 416.766482 502.956 409.385273 
+L 502.956 319.580566 
+Q 502.956 312.199358 493.9164 312.199358 
+L 280.9836 312.199358 
+Q 271.944 312.199358 271.944 319.580566 
+L 271.944 409.385273 
+Q 271.944 416.766482 280.9836 416.766482 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #fbe3ed; stroke: #ee7fac; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 527.0616 416.766482 
+L 739.9944 416.766482 
+Q 749.034 416.766482 749.034 409.385273 
+L 749.034 319.580566 
+Q 749.034 312.199358 739.9944 312.199358 
+L 527.0616 312.199358 
+Q 518.022 312.199358 518.022 319.580566 
+L 518.022 409.385273 
+Q 518.022 416.766482 527.0616 416.766482 
+z
+" clip-path="url(#pa3afcf866a)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="31.424167" transform="rotate(-0 387.45 31.424167)">Future impact of smart sensors on consumer electronics (C-9b)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="50.763597" transform="rotate(-0 387.45 50.763597)">devices that sense, understand and respond, without being asked</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="93.223498" transform="rotate(-0 141.372 93.223498)">Health on the wrist &amp; ear</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(61.478266 118.452545)">watch/earbuds/ring measure BP,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(71.582219 130.215225)">glucose trends, stress, sleep</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(85.984391 141.977904)">stages; early warnings</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="160.884578" transform="rotate(-0 141.372 160.884578)">medical-grade wearables</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="93.223498" transform="rotate(-0 387.45 93.223498)">Context-aware devices</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(313.505938 118.452545)">phone knows if you're driving,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(317.029344 130.215225)">sleeping or in a meeting and</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(335.787156 141.977904)">adapts automatically</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="93.223498" transform="rotate(-0 633.528 93.223498)">Natural interfaces</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(563.920438 118.452545)">voice, gesture (radar), gaze,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(572.728953 130.215225)">facial expression replace</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(614.813828 141.977904)">buttons</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="213.16814" transform="rotate(-0 141.372 213.16814)">AR / VR &amp; spatial computing</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(82.288719 238.397187)">depth (ToF, LiDAR), eye-</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(78.015766 250.159867)">tracking, IMUs build a 3-D</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(100.373547 261.922547)">map of the room</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="213.16814" transform="rotate(-0 387.45 213.16814)">Smart home that learns</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(313.142266 238.397187)">occupancy, air quality, energy</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(315.965891 250.159867)">sensing → automatic comfort</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(313.313766 261.922547)">and savings (Matter standard)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="213.16814" transform="rotate(-0 633.528 213.16814)">Always-on, ultra-low power</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(566.484516 238.397187)">edge AI at µW; battery-free</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(565.461641 250.159867)">sensors powered by light or</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(604.0055 261.922547)">radio waves</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="333.112782" transform="rotate(-0 141.372 333.112782)">Cars as consumer devices</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(74.325453 364.223169)">driver monitoring, cabin air</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(73.792578 375.985849)">quality, ADAS sensor fusion</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="333.112782" transform="rotate(-0 387.45 333.112782)">Cheaper, smaller, flexible</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(317.445078 364.223169)">printed and foldable sensors</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(321.927047 375.985849)">in clothes, packaging, toys</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="333.112782" transform="rotate(-0 633.528 333.112782)">Challenges to manage</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(556.317781 358.34183)">privacy, data security, e-waste,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.540781 370.104509)">battery life, accuracy claims,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(590.848234 381.867189)">over-dependence</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa3afcf866a">
+   <rect x="10.8" y="10.8" width="753.3" height="421.344"/>
+  </clipPath>
+ </defs>
+</svg>

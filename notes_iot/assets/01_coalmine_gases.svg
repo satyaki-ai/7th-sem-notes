@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="431.856pt" viewBox="0 0 774.9 431.856" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:48:12.839719</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 431.856 
+L 774.9 431.856 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.9056 172.506745 
+L 247.8384 172.506745 
+Q 256.878 172.506745 256.878 165.319778 
+L 256.878 77.878353 
+Q 256.878 70.691387 247.8384 70.691387 
+L 34.9056 70.691387 
+Q 25.866 70.691387 25.866 77.878353 
+L 25.866 165.319778 
+Q 25.866 172.506745 34.9056 172.506745 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 280.9836 172.506745 
+L 493.9164 172.506745 
+Q 502.956 172.506745 502.956 165.319778 
+L 502.956 77.878353 
+Q 502.956 70.691387 493.9164 70.691387 
+L 280.9836 70.691387 
+Q 271.944 70.691387 271.944 77.878353 
+L 271.944 165.319778 
+Q 271.944 172.506745 280.9836 172.506745 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 527.0616 172.506745 
+L 739.9944 172.506745 
+Q 749.034 172.506745 749.034 165.319778 
+L 749.034 77.878353 
+Q 749.034 70.691387 739.9944 70.691387 
+L 527.0616 70.691387 
+Q 518.022 70.691387 518.022 77.878353 
+L 518.022 165.319778 
+Q 518.022 172.506745 527.0616 172.506745 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 34.9056 289.294949 
+L 247.8384 289.294949 
+Q 256.878 289.294949 256.878 282.107982 
+L 256.878 194.666558 
+Q 256.878 187.479591 247.8384 187.479591 
+L 34.9056 187.479591 
+Q 25.866 187.479591 25.866 194.666558 
+L 25.866 282.107982 
+Q 25.866 289.294949 34.9056 289.294949 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.9836 289.294949 
+L 493.9164 289.294949 
+Q 502.956 289.294949 502.956 282.107982 
+L 502.956 194.666558 
+Q 502.956 187.479591 493.9164 187.479591 
+L 280.9836 187.479591 
+Q 271.944 187.479591 271.944 194.666558 
+L 271.944 282.107982 
+Q 271.944 289.294949 280.9836 289.294949 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #fbe3ed; stroke: #ee7fac; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 527.0616 289.294949 
+L 739.9944 289.294949 
+Q 749.034 289.294949 749.034 282.107982 
+L 749.034 194.666558 
+Q 749.034 187.479591 739.9944 187.479591 
+L 527.0616 187.479591 
+Q 518.022 187.479591 518.022 194.666558 
+L 518.022 282.107982 
+Q 518.022 289.294949 527.0616 289.294949 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.9056 406.083153 
+L 247.8384 406.083153 
+Q 256.878 406.083153 256.878 398.896187 
+L 256.878 311.454762 
+Q 256.878 304.267796 247.8384 304.267796 
+L 34.9056 304.267796 
+Q 25.866 304.267796 25.866 311.454762 
+L 25.866 398.896187 
+Q 25.866 406.083153 34.9056 406.083153 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 280.9836 406.083153 
+L 493.9164 406.083153 
+Q 502.956 406.083153 502.956 398.896187 
+L 502.956 311.454762 
+Q 502.956 304.267796 493.9164 304.267796 
+L 280.9836 304.267796 
+Q 271.944 304.267796 271.944 311.454762 
+L 271.944 398.896187 
+Q 271.944 406.083153 280.9836 406.083153 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 527.0616 406.083153 
+L 739.9944 406.083153 
+Q 749.034 406.083153 749.034 398.896187 
+L 749.034 311.454762 
+Q 749.034 304.267796 739.9944 304.267796 
+L 527.0616 304.267796 
+Q 518.022 304.267796 518.022 311.454762 
+L 518.022 398.896187 
+Q 518.022 406.083153 527.0616 406.083153 
+z
+" clip-path="url(#p6b43c4b08a)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="31.181364" transform="rotate(-0 387.45 31.181364)">Toxic and dangerous gases in coal mines (the 'damps')</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="49.921881" transform="rotate(-0 387.45 49.921881)">'damp' comes from the German 'Dampf' = vapour · mnemonic: 'My Cat Can Hear Nine Small Hens' = CH₄, CO, CO₂, H₂S, NOₓ, SO₂, H₂</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="91.054458" transform="rotate(-0 141.372 91.054458)">CH₄ methane = FIREDAMP</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(59.714266 115.377041)">from coal seams · lighter than air</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(63.574547 127.139721)">(collects near roof) · EXPLOSIVE</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(102.915422 138.902401)">at 5–15 % in air</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="156.934984" transform="rotate(-0 141.372 156.934984)">main cause of mine explosions</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="91.054458" transform="rotate(-0 387.45 91.054458)">CO = WHITEDAMP</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(326.539172 115.377041)">incomplete burning, coal</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(320.708938 127.139721)">self-heating, fires, blasting;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(308.076891 138.902401)">colourless, odourless, poisonous</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="156.934984" transform="rotate(-0 387.45 156.934984)">main poison after fires</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="91.054458" transform="rotate(-0 633.528 91.054458)">CO₂ (+ N₂) = BLACKDAMP</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(558.554938 115.377041)">'chokedamp': heavier than air,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(585.614422 127.139721)">pools in low places;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(570.294266 138.902401)">O₂-deficient → suffocation</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="207.842663" transform="rotate(-0 141.372 207.842663)">H₂S = STINKDAMP</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(68.388797 232.165246)">rotten-egg smell; from rotting</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(70.069344 243.927925)">timber, pyrite + water; toxic,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(85.600813 255.690605)">kills the sense of smell</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="207.842663" transform="rotate(-0 387.45 207.842663)">NO, NO₂ (NOₓ)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(316.949719 238.046586)">from blasting explosives and</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(312.404203 249.809265)">diesel machines; lung damage</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="207.842663" transform="rotate(-0 633.528 207.842663)">SO₂</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(559.584703 232.165246)">from burning sulphur-rich coal</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(577.025641 243.927925)">and pyrite (mine fires);</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.119688 255.690605)">choking, eye &amp; lung irritation</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="324.630867" transform="rotate(-0 141.372 324.630867)">H₂ hydrogen</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(75.774781 348.95345)">battery charging, water on</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(101.941547 360.71613)">hot coal in fires;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(94.8465 372.478809)">explosive (4–75 %)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="324.630867" transform="rotate(-0 387.45 324.630867)">AFTERDAMP</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(311.633984 354.83479)">mixture left after an explosion:</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(329.42175 366.59747)">CO + CO₂ + N₂, little O₂</text>
+   </g>
+   <g id="text_21">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="390.511393" transform="rotate(-0 387.45 390.511393)">historically killed more miners than the blast itself</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="324.630867" transform="rotate(-0 633.528 324.630867)">O₂ deficiency</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(580.712891 354.83479)">normal air 20.9 % O₂;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(574.290828 366.59747)">other gases push O₂ out</text>
+   </g>
+   <g id="text_24">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="390.511393" transform="rotate(-0 633.528 390.511393)">measured with every gas</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6b43c4b08a">
+   <rect x="10.8" y="10.8" width="753.3" height="410.256"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="442.944pt" viewBox="0 0 774.9 442.944" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:16:16.908971</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 442.944 
+L 774.9 442.944 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.9056 176.877197 
+L 247.8384 176.877197 
+Q 256.878 176.877197 256.878 169.495988 
+L 256.878 79.691282 
+Q 256.878 72.310073 247.8384 72.310073 
+L 34.9056 72.310073 
+Q 25.866 72.310073 25.866 79.691282 
+L 25.866 169.495988 
+Q 25.866 176.877197 34.9056 176.877197 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 280.9836 176.877197 
+L 493.9164 176.877197 
+Q 502.956 176.877197 502.956 169.495988 
+L 502.956 79.691282 
+Q 502.956 72.310073 493.9164 72.310073 
+L 280.9836 72.310073 
+Q 271.944 72.310073 271.944 79.691282 
+L 271.944 169.495988 
+Q 271.944 176.877197 280.9836 176.877197 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 527.0616 176.877197 
+L 739.9944 176.877197 
+Q 749.034 176.877197 749.034 169.495988 
+L 749.034 79.691282 
+Q 749.034 72.310073 739.9944 72.310073 
+L 527.0616 72.310073 
+Q 518.022 72.310073 518.022 79.691282 
+L 518.022 169.495988 
+Q 518.022 176.877197 527.0616 176.877197 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 34.9056 296.821839 
+L 247.8384 296.821839 
+Q 256.878 296.821839 256.878 289.440631 
+L 256.878 199.635924 
+Q 256.878 192.254715 247.8384 192.254715 
+L 34.9056 192.254715 
+Q 25.866 192.254715 25.866 199.635924 
+L 25.866 289.440631 
+Q 25.866 296.821839 34.9056 296.821839 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.9836 296.821839 
+L 493.9164 296.821839 
+Q 502.956 296.821839 502.956 289.440631 
+L 502.956 199.635924 
+Q 502.956 192.254715 493.9164 192.254715 
+L 280.9836 192.254715 
+Q 271.944 192.254715 271.944 199.635924 
+L 271.944 289.440631 
+Q 271.944 296.821839 280.9836 296.821839 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #fbe3ed; stroke: #ee7fac; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 527.0616 296.821839 
+L 739.9944 296.821839 
+Q 749.034 296.821839 749.034 289.440631 
+L 749.034 199.635924 
+Q 749.034 192.254715 739.9944 192.254715 
+L 527.0616 192.254715 
+Q 518.022 192.254715 518.022 199.635924 
+L 518.022 289.440631 
+Q 518.022 296.821839 527.0616 296.821839 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.9056 416.766482 
+L 247.8384 416.766482 
+Q 256.878 416.766482 256.878 409.385273 
+L 256.878 319.580566 
+Q 256.878 312.199358 247.8384 312.199358 
+L 34.9056 312.199358 
+Q 25.866 312.199358 25.866 319.580566 
+L 25.866 409.385273 
+Q 25.866 416.766482 34.9056 416.766482 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 280.9836 416.766482 
+L 493.9164 416.766482 
+Q 502.956 416.766482 502.956 409.385273 
+L 502.956 319.580566 
+Q 502.956 312.199358 493.9164 312.199358 
+L 280.9836 312.199358 
+Q 271.944 312.199358 271.944 319.580566 
+L 271.944 409.385273 
+Q 271.944 416.766482 280.9836 416.766482 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 527.0616 416.766482 
+L 739.9944 416.766482 
+Q 749.034 416.766482 749.034 409.385273 
+L 749.034 319.580566 
+Q 749.034 312.199358 739.9944 312.199358 
+L 527.0616 312.199358 
+Q 518.022 312.199358 518.022 319.580566 
+L 518.022 409.385273 
+Q 518.022 416.766482 527.0616 416.766482 
+z
+" clip-path="url(#p9eb1f0cf62)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="31.424167" transform="rotate(-0 387.45 31.424167)">Emerging smart-sensor applications in healthcare</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="50.763597" transform="rotate(-0 387.45 50.763597)">move from 'hospital, once in a while' to 'home, all the time' (B-6, part 1)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="93.223498" transform="rotate(-0 141.372 93.223498)">Wearable vital-sign monitors</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(77.410922 118.452545)">PPG heart rate, SpO₂, skin</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(66.983875 130.215225)">temperature, ECG on a watch;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(85.953766 141.977904)">irregular-rhythm alerts</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="160.884578" transform="rotate(-0 141.372 160.884578)">smartwatch ECG</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="93.223498" transform="rotate(-0 387.45 93.223498)">Continuous glucose monitoring</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(319.506906 118.452545)">tiny electrochemical needle</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(320.270234 130.215225)">sensor reads glucose every</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(316.492641 141.977904)">few minutes, sends to phone</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="160.884578" transform="rotate(-0 387.45 160.884578)">CGM patches</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="93.223498" transform="rotate(-0 633.528 93.223498)">Remote patient monitoring</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(564.825406 118.452545)">BP, weight, SpO₂ at home →</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(568.170422 130.215225)">cloud → doctor dashboard;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(584.574703 141.977904)">fewer hospital visits</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="160.884578" transform="rotate(-0 633.528 160.884578)">telemedicine</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="213.16814" transform="rotate(-0 141.372 213.16814)">Fall detection &amp; elderly care</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(67.776297 238.397187)">accelerometer + gyroscope +</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(87.027172 250.159867)">AI detect falls and call</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(90.951 261.922547)">family or ambulance</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="213.16814" transform="rotate(-0 387.45 213.16814)">Smart patches &amp; e-skin</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(318.007047 238.397187)">flexible, stretchable patches</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(336.4655 250.159867)">for sweat, hydration,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(351.503906 261.922547)">wound healing</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="213.16814" transform="rotate(-0 633.528 213.16814)">Ingestible &amp; implantable</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(563.5315 238.397187)">camera pills, smart pills that</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(563.007813 250.159867)">confirm medicine was taken,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(565.697453 261.922547)">implanted pressure sensors</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="333.112782" transform="rotate(-0 141.372 333.112782)">Breath analysis (e-nose)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(73.771141 364.223169)">gas-sensor arrays + AI sniff</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(77.270813 375.985849)">breath markers of disease</text>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="400.773863" transform="rotate(-0 141.372 400.773863)">research stage</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="333.112782" transform="rotate(-0 387.45 333.112782)">Smart hospital</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(321.543469 358.342212)">smart beds, infusion-pump</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(328.788578 370.104126)">sensors, asset tags, ICU</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(336.539766 381.866806)">alarms with AI triage</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="333.112782" transform="rotate(-0 633.528 333.112782)">Epidemic screening</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.182469 358.34183)">IR thermal cameras, contact-</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(561.813438 370.104509)">less thermometers, wearable</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(596.424281 381.867189)">contact tracing</text>
+   </g>
+   <g id="text_25">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="400.773863" transform="rotate(-0 633.528 400.773863)">COVID-19</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9eb1f0cf62">
+   <rect x="10.8" y="10.8" width="753.3" height="421.344"/>
+  </clipPath>
+ </defs>
+</svg>

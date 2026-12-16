@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="355.10481pt" viewBox="0 0 774.9 355.10481" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:54:46.076094</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 355.10481 
+L 774.9 355.10481 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 79.8525 239.745024 
+C 92.505075 239.745024 104.641136 234.59515 113.587857 225.429603 
+C 122.534579 216.264056 127.5615 203.831161 127.5615 190.86912 
+C 127.5615 177.907079 122.534579 165.474184 113.587857 156.308637 
+C 104.641136 147.14309 92.505075 141.993216 79.8525 141.993216 
+C 67.199925 141.993216 55.063864 147.14309 46.117143 156.308637 
+C 37.170421 165.474184 32.1435 177.907079 32.1435 190.86912 
+C 32.1435 203.831161 37.170421 216.264056 46.117143 225.429603 
+C 55.063864 234.59515 67.199925 239.745024 79.8525 239.745024 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #f4d9a8; stroke: #b38b3c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 79.8525 219.165696 
+C 87.177675 219.165696 94.203816 216.18419 99.383496 210.877821 
+C 104.563177 205.571451 107.4735 198.37346 107.4735 190.86912 
+C 107.4735 183.36478 104.563177 176.166789 99.383496 170.860419 
+C 94.203816 165.55405 87.177675 162.572544 79.8525 162.572544 
+C 72.527325 162.572544 65.501184 165.55405 60.321504 170.860419 
+C 55.141823 176.166789 52.2315 183.36478 52.2315 190.86912 
+C 52.2315 198.37346 55.141823 205.571451 60.321504 210.877821 
+C 65.501184 216.18419 72.527325 219.165696 79.8525 219.165696 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #fff3dc"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 174.015 239.745024 
+C 186.667575 239.745024 198.803636 234.59515 207.750357 225.429603 
+C 216.697079 216.264056 221.724 203.831161 221.724 190.86912 
+C 221.724 177.907079 216.697079 165.474184 207.750357 156.308637 
+C 198.803636 147.14309 186.667575 141.993216 174.015 141.993216 
+C 161.362425 141.993216 149.226364 147.14309 140.279643 156.308637 
+C 131.332921 165.474184 126.306 177.907079 126.306 190.86912 
+C 126.306 203.831161 131.332921 216.264056 140.279643 225.429603 
+C 149.226364 234.59515 161.362425 239.745024 174.015 239.745024 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #f4d9a8; stroke: #b38b3c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 174.015 219.165696 
+C 181.340175 219.165696 188.366316 216.18419 193.545996 210.877821 
+C 198.725677 205.571451 201.636 198.37346 201.636 190.86912 
+C 201.636 183.36478 198.725677 176.166789 193.545996 170.860419 
+C 188.366316 165.55405 181.340175 162.572544 174.015 162.572544 
+C 166.689825 162.572544 159.663684 165.55405 154.484004 170.860419 
+C 149.304323 176.166789 146.394 183.36478 146.394 190.86912 
+C 146.394 198.37346 149.304323 205.571451 154.484004 210.877821 
+C 159.663684 216.18419 166.689825 219.165696 174.015 219.165696 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #fff3dc"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 268.1775 239.745024 
+C 280.830075 239.745024 292.966136 234.59515 301.912857 225.429603 
+C 310.859579 216.264056 315.8865 203.831161 315.8865 190.86912 
+C 315.8865 177.907079 310.859579 165.474184 301.912857 156.308637 
+C 292.966136 147.14309 280.830075 141.993216 268.1775 141.993216 
+C 255.524925 141.993216 243.388864 147.14309 234.442143 156.308637 
+C 225.495421 165.474184 220.4685 177.907079 220.4685 190.86912 
+C 220.4685 203.831161 225.495421 216.264056 234.442143 225.429603 
+C 243.388864 234.59515 255.524925 239.745024 268.1775 239.745024 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #f4d9a8; stroke: #b38b3c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 268.1775 219.165696 
+C 275.502675 219.165696 282.528816 216.18419 287.708496 210.877821 
+C 292.888177 205.571451 295.7985 198.37346 295.7985 190.86912 
+C 295.7985 183.36478 292.888177 176.166789 287.708496 170.860419 
+C 282.528816 165.55405 275.502675 162.572544 268.1775 162.572544 
+C 260.852325 162.572544 253.826184 165.55405 248.646504 170.860419 
+C 243.466823 176.166789 240.5565 183.36478 240.5565 190.86912 
+C 240.5565 198.37346 243.466823 205.571451 248.646504 210.877821 
+C 253.826184 216.18419 260.852325 219.165696 268.1775 219.165696 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #fff3dc"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 456.5025 239.745024 
+C 469.155075 239.745024 481.291136 234.59515 490.237857 225.429603 
+C 499.184579 216.264056 504.2115 203.831161 504.2115 190.86912 
+C 504.2115 177.907079 499.184579 165.474184 490.237857 156.308637 
+C 481.291136 147.14309 469.155075 141.993216 456.5025 141.993216 
+C 443.849925 141.993216 431.713864 147.14309 422.767143 156.308637 
+C 413.820421 165.474184 408.7935 177.907079 408.7935 190.86912 
+C 408.7935 203.831161 413.820421 216.264056 422.767143 225.429603 
+C 431.713864 234.59515 443.849925 239.745024 456.5025 239.745024 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #f4d9a8; stroke: #b38b3c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 456.5025 233.313984 
+C 467.490262 233.313984 478.029473 228.841725 485.798995 220.882171 
+C 493.568516 212.922617 497.934 202.12563 497.934 190.86912 
+C 497.934 179.61261 493.568516 168.815623 485.798995 160.856069 
+C 478.029473 152.896515 467.490262 148.424256 456.5025 148.424256 
+C 445.514738 148.424256 434.975527 152.896515 427.206005 160.856069 
+C 419.436484 168.815623 415.071 179.61261 415.071 190.86912 
+C 415.071 202.12563 419.436484 212.922617 427.206005 220.882171 
+C 434.975527 228.841725 445.514738 233.313984 456.5025 233.313984 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #fff3dc"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 550.665 239.745024 
+C 563.317575 239.745024 575.453636 234.59515 584.400357 225.429603 
+C 593.347079 216.264056 598.374 203.831161 598.374 190.86912 
+C 598.374 177.907079 593.347079 165.474184 584.400357 156.308637 
+C 575.453636 147.14309 563.317575 141.993216 550.665 141.993216 
+C 538.012425 141.993216 525.876364 147.14309 516.929643 156.308637 
+C 507.982921 165.474184 502.956 177.907079 502.956 190.86912 
+C 502.956 203.831161 507.982921 216.264056 516.929643 225.429603 
+C 525.876364 234.59515 538.012425 239.745024 550.665 239.745024 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #f4d9a8; stroke: #b38b3c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 550.665 233.313984 
+C 561.652762 233.313984 572.191973 228.841725 579.961495 220.882171 
+C 587.731016 212.922617 592.0965 202.12563 592.0965 190.86912 
+C 592.0965 179.61261 587.731016 168.815623 579.961495 160.856069 
+C 572.191973 152.896515 561.652762 148.424256 550.665 148.424256 
+C 539.677238 148.424256 529.138027 152.896515 521.368505 160.856069 
+C 513.598984 168.815623 509.2335 179.61261 509.2335 190.86912 
+C 509.2335 202.12563 513.598984 212.922617 521.368505 220.882171 
+C 529.138027 228.841725 539.677238 233.313984 550.665 233.313984 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #fff3dc"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 644.8275 239.745024 
+C 657.480075 239.745024 669.616136 234.59515 678.562857 225.429603 
+C 687.509579 216.264056 692.5365 203.831161 692.5365 190.86912 
+C 692.5365 177.907079 687.509579 165.474184 678.562857 156.308637 
+C 669.616136 147.14309 657.480075 141.993216 644.8275 141.993216 
+C 632.174925 141.993216 620.038864 147.14309 611.092143 156.308637 
+C 602.145421 165.474184 597.1185 177.907079 597.1185 190.86912 
+C 597.1185 203.831161 602.145421 216.264056 611.092143 225.429603 
+C 620.038864 234.59515 632.174925 239.745024 644.8275 239.745024 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #f4d9a8; stroke: #b38b3c; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 644.8275 233.313984 
+C 655.815262 233.313984 666.354473 228.841725 674.123995 220.882171 
+C 681.893516 212.922617 686.259 202.12563 686.259 190.86912 
+C 686.259 179.61261 681.893516 168.815623 674.123995 160.856069 
+C 666.354473 152.896515 655.815262 148.424256 644.8275 148.424256 
+C 633.839738 148.424256 623.300527 152.896515 615.531005 160.856069 
+C 607.761484 168.815623 603.396 179.61261 603.396 190.86912 
+C 603.396 202.12563 607.761484 212.922617 615.531005 220.882171 
+C 623.300527 228.841725 633.839738 233.313984 644.8275 233.313984 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #fff3dc"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 339.226202 190.86912 
+Q 368.615852 190.86912 395.993041 190.86912 
+" clip-path="url(#pb92a6ab68d)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 389.593041 187.66912 
+L 395.993041 190.86912 
+L 389.593041 194.06912 
+z
+" clip-path="url(#pb92a6ab68d)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="31.844216" transform="rotate(-0 387.45 31.844216)">Metal-oxide (MOS / chemiresistor) gas sensor: n-type SnO₂ heated to 200–400 °C</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="52.219767" transform="rotate(-0 387.45 52.219767)">oxygen steals electrons in clean air → high R; a reducing gas (CO, CH₄, H₂, alcohol) gives them back → low R</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="135.0945" y="192.635526" transform="rotate(-0 135.0945 192.635526)">O⁻</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="118.914493" y="152.618125" transform="rotate(-0 118.914493 152.618125)">O⁻</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="79.8525" y="136.042374" transform="rotate(-0 79.8525 136.042374)">O⁻</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="40.790507" y="152.618125" transform="rotate(-0 40.790507 152.618125)">O⁻</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="24.6105" y="192.635526" transform="rotate(-0 24.6105 192.635526)">O⁻</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="40.790507" y="232.652928" transform="rotate(-0 40.790507 232.652928)">O⁻</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="79.8525" y="249.228678" transform="rotate(-0 79.8525 249.228678)">O⁻</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="118.914493" y="232.652928" transform="rotate(-0 118.914493 232.652928)">O⁻</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="229.257" y="192.635526" transform="rotate(-0 229.257 192.635526)">O⁻</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="213.076993" y="152.618125" transform="rotate(-0 213.076993 152.618125)">O⁻</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="174.015" y="136.042374" transform="rotate(-0 174.015 136.042374)">O⁻</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="134.953007" y="152.618125" transform="rotate(-0 134.953007 152.618125)">O⁻</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="118.773" y="192.635526" transform="rotate(-0 118.773 192.635526)">O⁻</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="134.953007" y="232.652928" transform="rotate(-0 134.953007 232.652928)">O⁻</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="174.015" y="249.228678" transform="rotate(-0 174.015 249.228678)">O⁻</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="213.076993" y="232.652928" transform="rotate(-0 213.076993 232.652928)">O⁻</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="323.4195" y="192.635526" transform="rotate(-0 323.4195 192.635526)">O⁻</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="307.239493" y="152.618125" transform="rotate(-0 307.239493 152.618125)">O⁻</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="268.1775" y="136.042374" transform="rotate(-0 268.1775 136.042374)">O⁻</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="229.115507" y="152.618125" transform="rotate(-0 229.115507 152.618125)">O⁻</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="212.9355" y="192.635526" transform="rotate(-0 212.9355 192.635526)">O⁻</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="229.115507" y="232.652928" transform="rotate(-0 229.115507 232.652928)">O⁻</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="268.1775" y="249.228678" transform="rotate(-0 268.1775 249.228678)">O⁻</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="307.239493" y="232.652928" transform="rotate(-0 307.239493 232.652928)">O⁻</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'" transform="translate(84.31725 262.950015)">In clean air: thick depletion layer</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'" transform="translate(91.68975 274.47264)">(dark rim) at grain boundaries</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="174.015" y="300.1968" transform="rotate(-0 174.015 300.1968)">high barrier → HIGH resistance Rₐ</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="511.7445" y="192.427714" transform="rotate(-0 511.7445 192.427714)">O⁻</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="495.564493" y="152.410312" transform="rotate(-0 495.564493 152.410312)">O⁻</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="456.5025" y="135.834562" transform="rotate(-0 456.5025 135.834562)">O⁻</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="417.440507" y="152.410312" transform="rotate(-0 417.440507 152.410312)">O⁻</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="401.2605" y="192.427714" transform="rotate(-0 401.2605 192.427714)">O⁻</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="417.440507" y="232.445115" transform="rotate(-0 417.440507 232.445115)">O⁻</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="456.5025" y="249.020866" transform="rotate(-0 456.5025 249.020866)">O⁻</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="495.564493" y="232.445115" transform="rotate(-0 495.564493 232.445115)">O⁻</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="605.907" y="192.427714" transform="rotate(-0 605.907 192.427714)">O⁻</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="589.726993" y="152.410312" transform="rotate(-0 589.726993 152.410312)">O⁻</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="550.665" y="135.834562" transform="rotate(-0 550.665 135.834562)">O⁻</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="511.603007" y="152.410312" transform="rotate(-0 511.603007 152.410312)">O⁻</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="495.423" y="192.427714" transform="rotate(-0 495.423 192.427714)">O⁻</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="511.603007" y="232.445115" transform="rotate(-0 511.603007 232.445115)">O⁻</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="550.665" y="249.020866" transform="rotate(-0 550.665 249.020866)">O⁻</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="589.726993" y="232.445115" transform="rotate(-0 589.726993 232.445115)">O⁻</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="700.0695" y="192.427714" transform="rotate(-0 700.0695 192.427714)">O⁻</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="683.889493" y="152.410312" transform="rotate(-0 683.889493 152.410312)">O⁻</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="644.8275" y="135.834562" transform="rotate(-0 644.8275 135.834562)">O⁻</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="605.765507" y="152.410312" transform="rotate(-0 605.765507 152.410312)">O⁻</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="589.5855" y="192.427714" transform="rotate(-0 589.5855 192.427714)">O⁻</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="605.765507" y="232.445115" transform="rotate(-0 605.765507 232.445115)">O⁻</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="644.8275" y="249.020866" transform="rotate(-0 644.8275 249.020866)">O⁻</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647; opacity: 0.35" x="683.889493" y="232.445115" transform="rotate(-0 683.889493 232.445115)">O⁻</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'" transform="translate(480.792 262.950015)">In CO: CO + O⁻ → CO₂ + e⁻</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'" transform="translate(472.70925 274.47264)">electrons return, rim shrinks</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="550.665" y="300.1968" transform="rotate(-0 550.665 300.1968)">low barrier → LOW resistance R_g</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #257de0" x="550.665" y="97.61904" transform="rotate(-0 550.665 97.61904)">CO molecules react with surface O⁻</text>
+   </g>
+   <g id="text_56">
+    <g id="patch_15">
+     <path d="M 349.765195 182.084995 
+L 387.469805 182.084995 
+Q 389.369805 182.084995 389.369805 180.184995 
+L 389.369805 170.684253 
+Q 389.369805 168.784253 387.469805 168.784253 
+L 349.765195 168.784253 
+Q 347.865195 168.784253 347.865195 170.684253 
+L 347.865195 180.184995 
+Q 347.865195 182.084995 349.765195 182.084995 
+z
+" style="fill: #ffffff; opacity: 0.9"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="368.6175" y="177.902769" transform="rotate(-0 368.6175 177.902769)">add gas</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: middle" x="387.45" y="341.99856" transform="rotate(-0 387.45 341.99856)">Sensitivity S = Rₐ / R_g (reducing gas)  ·  oxidising gases (NO₂, O₃) do the opposite: R rises</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb92a6ab68d">
+   <rect x="10.8" y="10.8" width="753.3" height="321.552"/>
+  </clipPath>
+ </defs>
+</svg>

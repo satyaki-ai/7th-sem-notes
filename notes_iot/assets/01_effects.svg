@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="420.768pt" viewBox="0 0 774.9 420.768" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:48:12.278751</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 420.768 
+L 774.9 420.768 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.9056 168.136292 
+L 247.8384 168.136292 
+Q 256.878 168.136292 256.878 161.143568 
+L 256.878 76.065425 
+Q 256.878 69.072701 247.8384 69.072701 
+L 34.9056 69.072701 
+Q 25.866 69.072701 25.866 76.065425 
+L 25.866 161.143568 
+Q 25.866 168.136292 34.9056 168.136292 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 280.9836 168.136292 
+L 493.9164 168.136292 
+Q 502.956 168.136292 502.956 161.143568 
+L 502.956 76.065425 
+Q 502.956 69.072701 493.9164 69.072701 
+L 280.9836 69.072701 
+Q 271.944 69.072701 271.944 76.065425 
+L 271.944 161.143568 
+Q 271.944 168.136292 280.9836 168.136292 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 527.0616 168.136292 
+L 739.9944 168.136292 
+Q 749.034 168.136292 749.034 161.143568 
+L 749.034 76.065425 
+Q 749.034 69.072701 739.9944 69.072701 
+L 527.0616 69.072701 
+Q 518.022 69.072701 518.022 76.065425 
+L 518.022 161.143568 
+Q 518.022 168.136292 527.0616 168.136292 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 34.9056 281.768058 
+L 247.8384 281.768058 
+Q 256.878 281.768058 256.878 274.775334 
+L 256.878 189.697191 
+Q 256.878 182.704467 247.8384 182.704467 
+L 34.9056 182.704467 
+Q 25.866 182.704467 25.866 189.697191 
+L 25.866 274.775334 
+Q 25.866 281.768058 34.9056 281.768058 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.9836 281.768058 
+L 493.9164 281.768058 
+Q 502.956 281.768058 502.956 274.775334 
+L 502.956 189.697191 
+Q 502.956 182.704467 493.9164 182.704467 
+L 280.9836 182.704467 
+Q 271.944 182.704467 271.944 189.697191 
+L 271.944 274.775334 
+Q 271.944 281.768058 280.9836 281.768058 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 527.0616 281.768058 
+L 739.9944 281.768058 
+Q 749.034 281.768058 749.034 274.775334 
+L 749.034 189.697191 
+Q 749.034 182.704467 739.9944 182.704467 
+L 527.0616 182.704467 
+Q 518.022 182.704467 518.022 189.697191 
+L 518.022 274.775334 
+Q 518.022 281.768058 527.0616 281.768058 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.9056 395.399825 
+L 247.8384 395.399825 
+Q 256.878 395.399825 256.878 388.407101 
+L 256.878 303.328958 
+Q 256.878 296.336234 247.8384 296.336234 
+L 34.9056 296.336234 
+Q 25.866 296.336234 25.866 303.328958 
+L 25.866 388.407101 
+Q 25.866 395.399825 34.9056 395.399825 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 280.9836 395.399825 
+L 493.9164 395.399825 
+Q 502.956 395.399825 502.956 388.407101 
+L 502.956 303.328958 
+Q 502.956 296.336234 493.9164 296.336234 
+L 280.9836 296.336234 
+Q 271.944 296.336234 271.944 303.328958 
+L 271.944 388.407101 
+Q 271.944 395.399825 280.9836 395.399825 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #fbe3ed; stroke: #ee7fac; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 527.0616 395.399825 
+L 739.9944 395.399825 
+Q 749.034 395.399825 749.034 388.407101 
+L 749.034 303.328958 
+Q 749.034 296.336234 739.9944 296.336234 
+L 527.0616 296.336234 
+Q 518.022 296.336234 518.022 303.328958 
+L 518.022 388.407101 
+Q 518.022 395.399825 527.0616 395.399825 
+z
+" clip-path="url(#p0b2f701de3)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="30.938561" transform="rotate(-0 387.45 30.938561)">Effects of adverse environmental parameters on living beings</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="49.080164" transform="rotate(-0 387.45 49.080164)">humans · animals · plants: every bad reading means a real harm</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="88.885419" transform="rotate(-0 141.372 88.885419)">Heat / cold</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(73.771906 112.301538)">heat stroke (body &gt; 40 °C),</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(59.912563 124.064217)">dehydration; cold → hypothermia</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(80.91825 135.826897)">(body &lt; 35 °C), frostbite</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="152.98539" transform="rotate(-0 141.372 152.98539)">livestock milk yield drops</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="88.885419" transform="rotate(-0 387.45 88.885419)">Humidity</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(308.691688 112.301538)">high RH: sweat can't evaporate,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(306.203406 124.064217)">mould, asthma; low RH: dry skin,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(330.848109 135.826897)">irritated airways, static</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="152.98539" transform="rotate(-0 387.45 152.98539)">fungal crop disease</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="88.885419" transform="rotate(-0 633.528 88.885419)">Particulate matter</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(565.774781 112.301538)">PM2.5 goes deep into lungs</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(552.940609 124.064217)">and blood: asthma, heart attack,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.132703 135.826897)">lung cancer, low birth weight</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="152.98539" transform="rotate(-0 633.528 152.98539)">leaves coated, less photosynthesis</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="202.517185" transform="rotate(-0 141.372 202.517185)">Toxic gases</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(64.211547 225.933304)">CO grabs haemoglobin (~200×</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(62.148188 237.695984)">stronger than O₂); H₂S, NO₂, SO₂</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(89.658625 249.458663)">irritate lungs, can kill</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="266.617156" transform="rotate(-0 141.372 266.617156)">SO₂/NO₂ → acid rain</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="202.517185" transform="rotate(-0 387.45 202.517185)">Low O₂ / high CO₂</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(323.181141 225.933304)">O₂ &lt; 19.5 %: deficient air;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(316.14275 237.695984)">&lt; 16 %: confusion; high CO₂:</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(302.892844 249.458663)">headache, drowsiness, suffocation</text>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="266.617156" transform="rotate(-0 387.45 266.617156)">fish die when water DO is low</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="202.517185" transform="rotate(-0 633.528 202.517185)">Noise</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(565.671422 225.933304)">hearing loss (long exposure</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(570.84475 237.695984)">&gt; 85 dB), stress, high BP,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(609.451391 249.458663)">sleep loss</text>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="266.617156" transform="rotate(-0 633.528 266.617156)">birds &amp; animals leave habitat</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="316.148952" transform="rotate(-0 141.372 316.148952)">Bad water</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(59.647656 339.56507)">wrong pH, heavy metals (As, Pb),</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(78.318188 351.32775)">nitrate, germs: diarrhoea,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(77.0595 363.09043)">cholera, arsenic poisoning</text>
+   </g>
+   <g id="text_23">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="380.248923" transform="rotate(-0 141.372 380.248923)">fish kill, algal bloom</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="316.148952" transform="rotate(-0 387.45 316.148952)">UV / radiation</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(334.824766 339.56507)">sunburn, skin cancer,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(319.947141 351.32775)">cataract; ionising radiation:</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(355.087031 363.09043)">DNA damage</text>
+   </g>
+   <g id="text_26">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="380.248923" transform="rotate(-0 387.45 380.248923)">crop yield loss</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="316.148952" transform="rotate(-0 633.528 316.148952)">Soil problems</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(569.053953 339.56507)">too dry / salty / acidic soil:</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(568.874797 351.32775)">low yield → food shortage;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(573.349109 363.09043)">pesticide residue in food</text>
+   </g>
+   <g id="text_29">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="380.248923" transform="rotate(-0 633.528 380.248923)">plants wilt, die</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0b2f701de3">
+   <rect x="10.8" y="10.8" width="753.3" height="399.168"/>
+  </clipPath>
+ </defs>
+</svg>

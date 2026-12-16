@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="376.416pt" viewBox="0 0 774.9 376.416" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:48:11.099583</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 376.416 
+L 774.9 376.416 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 32.714182 283.735385 
+L 122.425364 283.735385 
+Q 130.643182 283.735385 130.643182 275.547323 
+L 130.643182 114.515446 
+Q 130.643182 106.327385 122.425364 106.327385 
+L 32.714182 106.327385 
+Q 24.496364 106.327385 24.496364 114.515446 
+L 24.496364 275.547323 
+Q 24.496364 283.735385 32.714182 283.735385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 132.645305 195.031385 
+Q 139.206056 195.031385 143.754345 195.031385 
+" clip-path="url(#pcb8edabeda)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 137.354345 191.831385 
+L 143.754345 195.031385 
+L 137.354345 198.231385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 155.981455 283.735385 
+L 245.692636 283.735385 
+Q 253.910455 283.735385 253.910455 275.547323 
+L 253.910455 114.515446 
+Q 253.910455 106.327385 245.692636 106.327385 
+L 155.981455 106.327385 
+Q 147.763636 106.327385 147.763636 114.515446 
+L 147.763636 275.547323 
+Q 147.763636 283.735385 155.981455 283.735385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 255.912578 195.031385 
+Q 262.473328 195.031385 267.021618 195.031385 
+" clip-path="url(#pcb8edabeda)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 260.621618 191.831385 
+L 267.021618 195.031385 
+L 260.621618 198.231385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 279.248727 283.735385 
+L 368.959909 283.735385 
+Q 377.177727 283.735385 377.177727 275.547323 
+L 377.177727 114.515446 
+Q 377.177727 106.327385 368.959909 106.327385 
+L 279.248727 106.327385 
+Q 271.030909 106.327385 271.030909 114.515446 
+L 271.030909 275.547323 
+Q 271.030909 283.735385 279.248727 283.735385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 379.179851 195.031385 
+Q 385.740601 195.031385 390.28889 195.031385 
+" clip-path="url(#pcb8edabeda)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 383.88889 191.831385 
+L 390.28889 195.031385 
+L 383.88889 198.231385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 402.516 283.735385 
+L 492.227182 283.735385 
+Q 500.445 283.735385 500.445 275.547323 
+L 500.445 114.515446 
+Q 500.445 106.327385 492.227182 106.327385 
+L 402.516 106.327385 
+Q 394.298182 106.327385 394.298182 114.515446 
+L 394.298182 275.547323 
+Q 394.298182 283.735385 402.516 283.735385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 502.447123 195.031385 
+Q 509.007874 195.031385 513.556163 195.031385 
+" clip-path="url(#pcb8edabeda)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 507.156163 191.831385 
+L 513.556163 195.031385 
+L 507.156163 198.231385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 525.783273 283.735385 
+L 615.494455 283.735385 
+Q 623.712273 283.735385 623.712273 275.547323 
+L 623.712273 114.515446 
+Q 623.712273 106.327385 615.494455 106.327385 
+L 525.783273 106.327385 
+Q 517.565455 106.327385 517.565455 114.515446 
+L 517.565455 275.547323 
+Q 517.565455 283.735385 525.783273 283.735385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 625.714396 195.031385 
+Q 632.275147 195.031385 636.823436 195.031385 
+" clip-path="url(#pcb8edabeda)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 630.423436 191.831385 
+L 636.823436 195.031385 
+L 630.423436 198.231385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 649.050545 283.735385 
+L 738.761727 283.735385 
+Q 746.979545 283.735385 746.979545 275.547323 
+L 746.979545 114.515446 
+Q 746.979545 106.327385 738.761727 106.327385 
+L 649.050545 106.327385 
+Q 640.832727 106.327385 640.832727 114.515446 
+L 640.832727 275.547323 
+Q 640.832727 283.735385 649.050545 283.735385 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 693.676143 287.611698 
+Q 387.451628 360.642432 83.184675 288.079323 
+" clip-path="url(#pcb8edabeda)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ec4647; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 88.667754 292.676697 
+L 83.184675 288.079323 
+L 90.152422 286.451285 
+z
+" clip-path="url(#pcb8edabeda)" style="fill: #ec4647; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ec4647; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="32.432733" transform="rotate(-0 387.45 32.432733)">IoT environmental monitoring system: from air to action</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="54.259959" transform="rotate(-0 387.45 54.259959)">every IoT monitoring answer can be drawn as this chain</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="77.569773" y="134.983785" transform="rotate(-0 77.569773 134.983785)">SENSE</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(59.929491 201.328328)">sensors</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(37.61446 212.370124)">temperature, RH,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(41.686898 223.411921)">gas, PM2.5, pH,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(52.216585 234.454437)">noise, light</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="200.837045" y="134.983785" transform="rotate(-0 200.837045 134.983785)">CONDITION</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(187.230389 201.328328)">signal</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(172.455045 212.370843)">conditioning</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(168.713952 223.413359)">amplify, filter,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(190.936264 234.455156)">ADC</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="324.104318" y="134.983785" transform="rotate(-0 324.104318 134.983785)">PROCESS</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(309.466974 201.327968)">micro-</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(302.160162 212.370484)">controller</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(302.474256 223.412999)">calibrate,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(288.879818 234.455515)">average, check</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="447.371591" y="134.983785" transform="rotate(-0 447.371591 134.983785)">SEND</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(411.798497 201.328328)">communication</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(420.80156 212.370843)">Wi-Fi, LoRa,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(416.366153 223.413359)">ZigBee, GSM,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(432.133372 234.455156)">NB-IoT</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'" transform="translate(544.778512 128.68276)">STORE &amp;</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'" transform="translate(544.423317 141.284811)">ANALYSE</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(539.146114 201.327968)">cloud / server</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(547.849457 212.370484)">database,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(542.445176 223.412999)">dashboards,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(541.594176 234.455515)">AI prediction</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="693.906136" y="134.983785" transform="rotate(-0 693.906136 134.983785)">ACT</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(658.43223 201.327968)">alerts &amp; control</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(649.163949 212.370484)">SMS alarm, fan ON,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(668.579543 223.412999)">shut valve,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(655.812386 234.455515)">public AQI board</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="387.45" y="346.327255" transform="rotate(-0 387.45 346.327255)">feedback loop: the action changes the environment, the sensors measure it again</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcb8edabeda">
+   <rect x="10.8" y="10.8" width="753.3" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

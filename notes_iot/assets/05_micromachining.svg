@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="969.84pt" height="314.214567pt" viewBox="0 0 969.84 314.214567" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:12:21.742698</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 314.214567 
+L 969.84 314.214567 
+L 969.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 49.815 253.195947 
+L 166.86 253.195947 
+L 221.481 132.671259 
+L 49.815 132.671259 
+z
+" clip-path="url(#p86f0189bf6)" style="fill: #cfcfcf; stroke: #888888; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 322.92 253.195947 
+L 439.965 253.195947 
+L 439.965 132.671259 
+L 268.299 132.671259 
+z
+" clip-path="url(#p86f0189bf6)" style="fill: #cfcfcf; stroke: #888888; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 49.815 132.671259 
+L 439.965 132.671259 
+L 439.965 117.940464 
+L 49.815 117.940464 
+z
+" clip-path="url(#p86f0189bf6)" style="fill: #f47230; stroke: #f47230; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="244.89" y="99.192179" transform="rotate(-0 244.89 99.192179)">thin Si diaphragm (pressure sensor)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="244.89" y="267.926742" transform="rotate(-0 244.89 267.926742)">KOH etch from the back → sloped {111} walls at 54.7°</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ec4647" x="187.1478" y="243.152223" transform="rotate(-0 187.1478 243.152223)">54.7°</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="244.89" y="290.692516" transform="rotate(-0 244.89 290.692516)">used for: pressure sensors, thermal isolation membranes, nozzles</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="10.8" y="19.538203" transform="rotate(-0 10.8 19.538203)">(a) Bulk micromachining: etch INTO the wafer</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 514.269 253.195947 
+L 709.344 253.195947 
+L 709.344 199.629419 
+L 514.269 199.629419 
+z
+" clip-path="url(#pfb7b1142a5)" style="fill: #cfcfcf; stroke: #cfcfcf; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 740.556 253.195947 
+L 935.631 253.195947 
+L 935.631 199.629419 
+L 740.556 199.629419 
+z
+" clip-path="url(#pfb7b1142a5)" style="fill: #cfcfcf; stroke: #cfcfcf; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 537.678 199.629419 
+L 685.935 199.629419 
+L 685.935 179.541971 
+L 537.678 179.541971 
+z
+" clip-path="url(#pfb7b1142a5)" style="fill: #f2a600; stroke: #f2a600; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 537.678 179.541971 
+L 685.935 179.541971 
+L 685.935 166.150339 
+L 537.678 166.150339 
+z
+" clip-path="url(#pfb7b1142a5)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 763.965 199.629419 
+L 787.374 199.629419 
+L 787.374 179.541971 
+L 763.965 179.541971 
+z
+" clip-path="url(#pfb7b1142a5)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 763.965 179.541971 
+L 912.222 179.541971 
+L 912.222 166.150339 
+L 763.965 166.150339 
+z
+" clip-path="url(#pfb7b1142a5)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 715.242923 179.541971 
+Q 724.948965 179.541971 732.642545 179.541971 
+" clip-path="url(#pfb7b1142a5)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 726.242545 176.341971 
+L 732.642545 179.541971 
+L 726.242545 182.741971 
+z
+" clip-path="url(#pfb7b1142a5)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'" transform="translate(541.332187 129.044723)">1 deposit sacrificial SiO₂ (yellow)</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'" transform="translate(556.160469 139.367075)">+ structural poly-Si (blue)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'" transform="translate(786.031016 129.044723)">2 dissolve the sacrificial layer</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'" transform="translate(792.138359 139.367075)">(HF) → free-standing beam</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="724.95" y="290.692516" transform="rotate(-0 724.95 290.692516)">used for: accelerometers, gyroscopes, comb drives, micromirrors</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="490.86" y="19.538203" transform="rotate(-0 490.86 19.538203)">(b) Surface micromachining: build ON the wafer</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p86f0189bf6">
+   <rect x="10.8" y="25.538203" width="468.18" height="277.876364"/>
+  </clipPath>
+  <clipPath id="pfb7b1142a5">
+   <rect x="490.86" y="25.538203" width="468.18" height="277.876364"/>
+  </clipPath>
+ </defs>
+</svg>

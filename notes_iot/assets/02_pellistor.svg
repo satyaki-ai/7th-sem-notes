@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="743.407351pt" height="365.328pt" viewBox="0 0 743.407351 365.328" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:54:46.481086</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 365.328 
+L 743.407351 365.328 
+L 743.407351 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 238.016442 236.769333 
+C 244.742957 236.769333 251.194877 234.086567 255.951241 229.311881 
+C 260.707605 224.537196 263.380078 218.060425 263.380078 211.308 
+C 263.380078 204.555575 260.707605 198.078804 255.951241 193.304119 
+C 251.194877 188.529433 244.742957 185.846667 238.016442 185.846667 
+C 231.289927 185.846667 224.838007 188.529433 220.081642 193.304119 
+C 215.325278 198.078804 212.652805 204.555575 212.652805 211.308 
+C 212.652805 218.060425 215.325278 224.537196 220.081642 229.311881 
+C 224.838007 234.086567 231.289927 236.769333 238.016442 236.769333 
+z
+" clip-path="url(#pfa5c61d391)" style="fill: #ffffff; stroke: #222222; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 435.852805 163.568 
+L 712.316442 163.568 
+Q 719.925533 163.568 719.925533 155.9296 
+L 719.925533 69.361067 
+Q 719.925533 61.722667 712.316442 61.722667 
+L 435.852805 61.722667 
+Q 428.243714 61.722667 428.243714 69.361067 
+L 428.243714 155.9296 
+Q 428.243714 163.568 435.852805 163.568 
+z
+" clip-path="url(#pfa5c61d391)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 435.852805 303.605333 
+L 712.316442 303.605333 
+Q 719.925533 303.605333 719.925533 295.966933 
+L 719.925533 196.667733 
+Q 719.925533 189.029333 712.316442 189.029333 
+L 435.852805 189.029333 
+Q 428.243714 189.029333 428.243714 196.667733 
+L 428.243714 295.966933 
+Q 428.243714 303.605333 435.852805 303.605333 
+z
+" clip-path="url(#pfa5c61d391)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="383.857351" y="31.745656" transform="rotate(-0 383.857351 31.745656)">Catalytic bead (pellistor) methane sensor in a Wheatstone bridge</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="383.857351" y="51.878093" transform="rotate(-0 383.857351 51.878093)">methane burns on the hot ACTIVE bead → bead heats → Pt coil resistance rises → bridge unbalances</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 111.19826 106.28 
+L 364.834624 106.28 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 111.19826 316.336 
+L 364.834624 316.336 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 111.19826 106.28 
+L 111.19826 139.698 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 111.19826 177.89 
+L 111.19826 211.308 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 111.19826 139.698 
+L 118.17326 142.880667 
+L 104.22326 146.063333 
+L 118.17326 149.246 
+L 104.22326 152.428667 
+L 118.17326 155.611333 
+L 104.22326 158.794 
+L 118.17326 161.976667 
+L 104.22326 165.159333 
+L 118.17326 168.342 
+L 104.22326 171.524667 
+L 118.17326 174.707333 
+L 111.19826 177.89 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(27.539297 155.731012)">Active bead</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(10.8 166.533473)">(catalyst, ~450 °C)</text>
+   </g>
+   <g id="line2d_6">
+    <path d="M 111.19826 211.308 
+L 111.19826 244.726 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 111.19826 282.918 
+L 111.19826 316.336 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 111.19826 244.726 
+L 118.17326 247.908667 
+L 104.22326 251.091333 
+L 118.17326 254.274 
+L 104.22326 257.456667 
+L 118.17326 260.639333 
+L 104.22326 263.822 
+L 118.17326 267.004667 
+L 104.22326 270.187333 
+L 118.17326 273.37 
+L 104.22326 276.552667 
+L 118.17326 279.735333 
+L 111.19826 282.918 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(11.233828 260.759012)">Compensator bead</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(25.8075 271.561473)">(no catalyst)</text>
+   </g>
+   <g id="line2d_9">
+    <path d="M 364.834624 106.28 
+L 364.834624 139.698 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 364.834624 177.89 
+L 364.834624 211.308 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 364.834624 139.698 
+L 371.809624 142.880667 
+L 357.859624 146.063333 
+L 371.809624 149.246 
+L 357.859624 152.428667 
+L 371.809624 155.611333 
+L 357.859624 158.794 
+L 371.809624 161.976667 
+L 357.859624 165.159333 
+L 371.809624 168.342 
+L 357.859624 171.524667 
+L 371.809624 174.707333 
+L 364.834624 177.89 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="383.857351" y="161.521539" transform="rotate(-0 383.857351 161.521539)">R1</text>
+   </g>
+   <g id="line2d_12">
+    <path d="M 364.834624 211.308 
+L 364.834624 244.726 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 364.834624 282.918 
+L 364.834624 316.336 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 364.834624 244.726 
+L 371.809624 247.908667 
+L 357.859624 251.091333 
+L 371.809624 254.274 
+L 357.859624 257.456667 
+L 371.809624 260.639333 
+L 357.859624 263.822 
+L 371.809624 267.004667 
+L 357.859624 270.187333 
+L 371.809624 273.37 
+L 357.859624 276.552667 
+L 371.809624 279.735333 
+L 364.834624 282.918 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="383.857351" y="266.549539" transform="rotate(-0 383.857351 266.549539)">R2</text>
+   </g>
+   <g id="line2d_15">
+    <path d="M 111.19826 211.308 
+L 199.970987 211.308 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 276.061896 211.308 
+L 364.834624 211.308 
+" clip-path="url(#pfa5c61d391)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="238.016442" y="214.425187" transform="rotate(-0 238.016442 214.425187)">V</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ec4647" x="238.016442" y="252.682667" transform="rotate(-0 238.016442 252.682667)">V_out ∝ % CH₄</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="238.016442" y="87.184" transform="rotate(-0 238.016442 87.184)">+ supply</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="238.016442" y="335.432" transform="rotate(-0 238.016442 335.432)">0 V</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(499.69328 103.678927)">Range 0–100 % LEL (0–5 % CH₄)</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(499.165717 116.075208)">CH₄ + 2O₂ → CO₂ + 2H₂O + heat</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(462.135717 126.683958)">Compensator cancels ambient temp. &amp; humidity</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(560.735319 227.385365)">Limits</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(507.842202 237.986794)">• needs O₂ (about &gt;10–12 %)</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(477.206038 248.773177)">• poisoned by silicones, lead; H₂S inhibits it</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(480.968374 259.898177)">• above ~10 % CH₄ reading is ambiguous</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(492.460499 271.023177)">  → use NDIR for high concentrations</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 111.19826 214.1724 
+C 111.954993 214.1724 112.680834 213.870589 113.215925 213.333437 
+C 113.751016 212.796285 114.051669 212.067648 114.051669 211.308 
+C 114.051669 210.548352 113.751016 209.819715 113.215925 209.282563 
+C 112.680834 208.745411 111.954993 208.4436 111.19826 208.4436 
+C 110.441527 208.4436 109.715686 208.745411 109.180595 209.282563 
+C 108.645504 209.819715 108.344851 210.548352 108.344851 211.308 
+C 108.344851 212.067648 108.645504 212.796285 109.180595 213.333437 
+C 109.715686 213.870589 110.441527 214.1724 111.19826 214.1724 
+z
+" clip-path="url(#pfa5c61d391)" style="fill: #222222; stroke: #222222; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 364.834624 214.1724 
+C 365.591357 214.1724 366.317198 213.870589 366.852288 213.333437 
+C 367.387379 212.796285 367.688033 212.067648 367.688033 211.308 
+C 367.688033 210.548352 367.387379 209.819715 366.852288 209.282563 
+C 366.317198 208.745411 365.591357 208.4436 364.834624 208.4436 
+C 364.077891 208.4436 363.35205 208.745411 362.816959 209.282563 
+C 362.281868 209.819715 361.981214 210.548352 361.981214 211.308 
+C 361.981214 212.067648 362.281868 212.796285 362.816959 213.333437 
+C 363.35205 213.870589 364.077891 214.1724 364.834624 214.1724 
+z
+" clip-path="url(#pfa5c61d391)" style="fill: #222222; stroke: #222222; stroke-linejoin: miter"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfa5c61d391">
+   <rect x="35.107351" y="10.8" width="697.5" height="343.728"/>
+  </clipPath>
+ </defs>
+</svg>

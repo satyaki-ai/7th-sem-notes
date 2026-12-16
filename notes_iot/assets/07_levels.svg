@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="283.341547pt" viewBox="0 0 774.9 283.341547" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:19:06.254585</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 283.341547 
+L 774.9 283.341547 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.9056 155.024934 
+L 247.8384 155.024934 
+Q 256.878 155.024934 256.878 148.614937 
+L 256.878 70.626639 
+Q 256.878 64.216642 247.8384 64.216642 
+L 34.9056 64.216642 
+Q 25.866 64.216642 25.866 70.626639 
+L 25.866 148.614937 
+Q 25.866 155.024934 34.9056 155.024934 
+z
+" clip-path="url(#p4e8b76e1e5)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 280.9836 155.024934 
+L 493.9164 155.024934 
+Q 502.956 155.024934 502.956 148.614937 
+L 502.956 70.626639 
+Q 502.956 64.216642 493.9164 64.216642 
+L 280.9836 64.216642 
+Q 271.944 64.216642 271.944 70.626639 
+L 271.944 148.614937 
+Q 271.944 155.024934 280.9836 155.024934 
+z
+" clip-path="url(#p4e8b76e1e5)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 527.0616 155.024934 
+L 739.9944 155.024934 
+Q 749.034 155.024934 749.034 148.614937 
+L 749.034 70.626639 
+Q 749.034 64.216642 739.9944 64.216642 
+L 527.0616 64.216642 
+Q 518.022 64.216642 518.022 70.626639 
+L 518.022 148.614937 
+Q 518.022 155.024934 527.0616 155.024934 
+z
+" clip-path="url(#p4e8b76e1e5)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 34.9056 259.187387 
+L 247.8384 259.187387 
+Q 256.878 259.187387 256.878 252.77739 
+L 256.878 174.789092 
+Q 256.878 168.379095 247.8384 168.379095 
+L 34.9056 168.379095 
+Q 25.866 168.379095 25.866 174.789092 
+L 25.866 252.77739 
+Q 25.866 259.187387 34.9056 259.187387 
+z
+" clip-path="url(#p4e8b76e1e5)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.9836 259.187387 
+L 493.9164 259.187387 
+Q 502.956 259.187387 502.956 252.77739 
+L 502.956 174.789092 
+Q 502.956 168.379095 493.9164 168.379095 
+L 280.9836 168.379095 
+Q 271.944 168.379095 271.944 174.789092 
+L 271.944 252.77739 
+Q 271.944 259.187387 280.9836 259.187387 
+z
+" clip-path="url(#p4e8b76e1e5)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 527.0616 259.187387 
+L 739.9944 259.187387 
+Q 749.034 259.187387 749.034 252.77739 
+L 749.034 174.789092 
+Q 749.034 168.379095 739.9944 168.379095 
+L 527.0616 168.379095 
+Q 518.022 168.379095 518.022 174.789092 
+L 518.022 252.77739 
+Q 518.022 259.187387 527.0616 259.187387 
+z
+" clip-path="url(#p4e8b76e1e5)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="30.210153" transform="rotate(-0 387.45 30.210153)">IoT deployment levels 1–6 (Bahga &amp; Madisetti)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="46.555013" transform="rotate(-0 387.45 46.555013)">complexity grows from one local node to many nodes with cloud analytics</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="82.378301" transform="rotate(-0 141.372 82.378301)">Level 1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(80.498688 103.075027)">one node senses, stores,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(74.036047 114.837706)">analyses and hosts the app</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(125.692766 126.600386)">locally</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="141.136607" transform="rotate(-0 141.372 141.136607)">home-automation controller</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="82.378301" transform="rotate(-0 387.45 82.378301)">Level 2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(327.214453 103.075027)">one node; data stored in</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(319.111844 114.837706)">the cloud; app cloud-based;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(354.636078 126.600386)">analysis local</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="141.136607" transform="rotate(-0 387.45 141.136607)">smart irrigation</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="82.378301" transform="rotate(-0 633.528 82.378301)">Level 3</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(562.633422 108.956367)">one node; data AND analysis</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(579.077516 120.719046)">in the cloud (big data)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="141.136607" transform="rotate(-0 633.528 141.136607)">package tracking</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="141.372" y="186.540753" transform="rotate(-0 141.372 186.540753)">Level 4</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(73.672375 207.237479)">many nodes, local analysis;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(66.762609 219.000159)">cloud storage; observer nodes</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(107.495391 230.762839)">can subscribe</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="141.372" y="245.29906" transform="rotate(-0 141.372 245.29906)">noise monitoring</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="186.540753" transform="rotate(-0 387.45 186.540753)">Level 5</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(330.201922 207.237479)">many end nodes + one</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(329.052719 219.000159)">coordinator node; cloud</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(336.663031 230.762839)">storage and analysis</text>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="245.29906" transform="rotate(-0 387.45 245.29906)">forest-fire WSN</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="633.528" y="186.540753" transform="rotate(-0 633.528 186.540753)">Level 6</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(560.086188 207.237479)">many independent end nodes</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(570.079125 219.000159)">send to cloud; centralised</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(590.177547 230.762839)">controller sees all</text>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="633.528" y="245.29906" transform="rotate(-0 633.528 245.29906)">weather monitoring</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4e8b76e1e5">
+   <rect x="10.8" y="10.8" width="753.3" height="261.741547"/>
+  </clipPath>
+ </defs>
+</svg>

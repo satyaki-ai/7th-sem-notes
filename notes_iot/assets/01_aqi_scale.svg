@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="861.544083pt" height="256.994489pt" viewBox="0 0 861.544083 256.994489" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:48:11.732874</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 256.994489 
+L 861.544083 256.994489 
+L 861.544083 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.8 147.070125 
+L 96.30329 147.070125 
+L 96.30329 66.302125 
+L 10.8 66.302125 
+z
+" clip-path="url(#p8dc6f8827d)" style="fill: #009966; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 96.30329 147.070125 
+L 180.130045 147.070125 
+L 180.130045 66.302125 
+L 96.30329 66.302125 
+z
+" clip-path="url(#p8dc6f8827d)" style="fill: #8dc63f; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 180.130045 147.070125 
+L 347.783554 147.070125 
+L 347.783554 66.302125 
+L 180.130045 66.302125 
+z
+" clip-path="url(#p8dc6f8827d)" style="fill: #f2c21a; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 347.783554 147.070125 
+L 515.437064 147.070125 
+L 515.437064 66.302125 
+L 347.783554 66.302125 
+z
+" clip-path="url(#p8dc6f8827d)" style="fill: #f47230; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 515.437064 147.070125 
+L 683.090573 147.070125 
+L 683.090573 66.302125 
+L 515.437064 66.302125 
+z
+" clip-path="url(#p8dc6f8827d)" style="fill: #e0262b; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 683.090573 147.070125 
+L 850.744083 147.070125 
+L 850.744083 66.302125 
+L 683.090573 66.302125 
+z
+" clip-path="url(#p8dc6f8827d)" style="fill: #7e0023; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(38.742377 100.482294)">Good</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(40.294127 112.004169)">0–50</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="52.713377" y="194.093973" transform="rotate(-0 52.713377 194.093973)">minimal impact</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(104.62515 100.482294)">Satisfactory</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(118.27965 112.004169)">51–100</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(102.760712 188.932797)">minor breathing</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(90.593056 199.255148)">discomfort (sensitive)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(237.196282 100.482294)">Moderate</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(240.680032 112.004169)">101–200</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(214.050157 188.932797)">discomfort for asthma,</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(220.642594 199.255148)">heart, lung patients</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(418.291291 100.481919)">Poor</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(408.333541 112.003794)">201–300</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(390.030213 188.932797)">discomfort to most</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(393.641541 199.255148)">on long exposure</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(572.152301 100.481919)">Very poor</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(575.987051 112.003794)">301–400</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(560.10852 188.932797)">respiratory illness</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(561.295051 199.255148)">on long exposure</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(747.35906 100.481919)">Severe</text>
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(743.64056 112.003794)">401–500</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(716.712373 188.932797)">affects healthy people,</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(725.276764 199.255148)">serious for the sick</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="10.8" y="40.603216" transform="rotate(-0 10.8 40.603216)">AQI = worst sub-index among PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, Pb</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="10.8" y="19.918125" transform="rotate(-0 10.8 19.918125)">India's National Air Quality Index (CPCB, 2014): 6 colour bands, 8 pollutants</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8dc6f8827d">
+   <rect x="10.8" y="25.918125" width="839.944083" height="220.276364"/>
+  </clipPath>
+ </defs>
+</svg>

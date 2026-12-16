@@ -9,5 +9,14 @@ desktop.ini
 .vscode/
 .idea/
 
+# Website code and build output (deployed to Netlify by hand, never pushed to GitHub)
+website/
+site/
+site.zip
+netlify.toml
+.netlify/
+vercel.json
+.vercel/
+
 # Uncomment the next line if you do NOT want to upload the question-paper / syllabus PDFs
 # *.pdf

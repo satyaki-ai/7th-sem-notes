@@ -1,0 +1,7 @@
+flowchart LR
+  A[Measure the parameter] --> B{Inside the safe limit?}
+  B -- Yes --> C[Store data and keep watching]
+  C --> A
+  B -- No --> D[Raise an alert: SMS, siren, app]
+  D --> E[Take action: fan on, valve shut, evacuate]
+  E --> A

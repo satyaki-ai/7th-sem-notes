@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="747pt" height="398.592pt" viewBox="0 0 747 398.592" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:19:03.261727</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 398.592 
+L 747 398.592 
+L 747 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.317931 181.054452 
+L 303.461379 181.054452 
+Q 310.965517 181.054452 310.965517 173.757832 
+L 310.965517 115.384877 
+Q 310.965517 108.088258 303.461379 108.088258 
+L 43.317931 108.088258 
+Q 35.813793 108.088258 35.813793 115.384877 
+L 35.813793 173.757832 
+Q 35.813793 181.054452 43.317931 181.054452 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.317931 266.181677 
+L 303.461379 266.181677 
+Q 310.965517 266.181677 310.965517 258.885058 
+L 310.965517 200.512103 
+Q 310.965517 193.215484 303.461379 193.215484 
+L 43.317931 193.215484 
+Q 35.813793 193.215484 35.813793 200.512103 
+L 35.813793 258.885058 
+Q 35.813793 266.181677 43.317931 266.181677 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 43.317931 351.308903 
+L 303.461379 351.308903 
+Q 310.965517 351.308903 310.965517 344.012284 
+L 310.965517 285.639329 
+Q 310.965517 278.34271 303.461379 278.34271 
+L 43.317931 278.34271 
+Q 35.813793 278.34271 35.813793 285.639329 
+L 35.813793 344.012284 
+Q 35.813793 351.308903 43.317931 351.308903 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 406.017931 150.651871 
+L 703.682069 150.651871 
+Q 711.186207 150.651871 711.186207 143.355252 
+L 711.186207 111.736568 
+Q 711.186207 104.439948 703.682069 104.439948 
+L 406.017931 104.439948 
+Q 398.513793 104.439948 398.513793 111.736568 
+L 398.513793 143.355252 
+Q 398.513793 150.651871 406.017931 150.651871 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #eeeeee; stroke: #666666; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 406.017931 202.94431 
+L 703.682069 202.94431 
+Q 711.186207 202.94431 711.186207 195.64769 
+L 711.186207 164.029006 
+Q 711.186207 156.732387 703.682069 156.732387 
+L 406.017931 156.732387 
+Q 398.513793 156.732387 398.513793 164.029006 
+L 398.513793 195.64769 
+Q 398.513793 202.94431 406.017931 202.94431 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 406.017931 255.236748 
+L 703.682069 255.236748 
+Q 711.186207 255.236748 711.186207 247.940129 
+L 711.186207 216.321445 
+Q 711.186207 209.024826 703.682069 209.024826 
+L 406.017931 209.024826 
+Q 398.513793 209.024826 398.513793 216.321445 
+L 398.513793 247.940129 
+Q 398.513793 255.236748 406.017931 255.236748 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 406.017931 307.529187 
+L 703.682069 307.529187 
+Q 711.186207 307.529187 711.186207 300.232568 
+L 711.186207 268.613884 
+Q 711.186207 261.317265 703.682069 261.317265 
+L 406.017931 261.317265 
+Q 398.513793 261.317265 398.513793 268.613884 
+L 398.513793 300.232568 
+Q 398.513793 307.529187 406.017931 307.529187 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 406.017931 359.821626 
+L 703.682069 359.821626 
+Q 711.186207 359.821626 711.186207 352.525006 
+L 711.186207 320.906323 
+Q 711.186207 313.609703 703.682069 313.609703 
+L 406.017931 313.609703 
+Q 398.513793 313.609703 398.513793 320.906323 
+L 398.513793 352.525006 
+Q 398.513793 359.821626 406.017931 359.821626 
+z
+" clip-path="url(#p90ddc7a7bc)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="373.5" y="31.31843" transform="rotate(-0 373.5 31.31843)">IoT layered architectures</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="373.5" y="50.397043" transform="rotate(-0 373.5 50.397043)">3-layer (basic) and 5-layer (extended); the 5-layer splits 'network' and adds processing and business</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: middle" x="173.389655" y="129.978116" transform="rotate(-0 173.389655 129.978116)">Application layer</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle" x="173.389655" y="161.346953" transform="rotate(-0 173.389655 161.346953)">smart home, health, farm apps</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: middle" x="173.389655" y="215.105342" transform="rotate(-0 173.389655 215.105342)">Network layer</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'" transform="translate(99.82403 241.43303)">Wi-Fi, BLE, LoRa, 4G/5G, gateways,</text>
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'" transform="translate(153.276249 251.515327)">IP routing</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: middle" x="173.389655" y="300.232568" transform="rotate(-0 173.389655 300.232568)">Perception layer</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'" transform="translate(111.831436 326.559928)">sensors, actuators, RFID tags</text>
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'" transform="translate(146.585124 336.642225)">(the 'things')</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="173.389655" y="89.84671" transform="rotate(-0 173.389655 89.84671)">3-layer</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="411.02069" y="130.040035" transform="rotate(-0 411.02069 130.040035)">Business layer</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="698.67931" y="129.624347" transform="rotate(-0 698.67931 129.624347)">business models, profit, privacy policy</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="411.02069" y="182.332473" transform="rotate(-0 411.02069 182.332473)">Application layer</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="698.67931" y="181.916786" transform="rotate(-0 698.67931 181.916786)">user-facing services</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="411.02069" y="234.624912" transform="rotate(-0 411.02069 234.624912)">Processing layer</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="698.67931" y="234.209225" transform="rotate(-0 698.67931 234.209225)">middleware: storage, analytics, cloud</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="411.02069" y="286.917351" transform="rotate(-0 411.02069 286.917351)">Transport layer</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="698.67931" y="286.501663" transform="rotate(-0 698.67931 286.501663)">moves data: Wi-Fi, BLE, LoRa, 4G</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="411.02069" y="339.20979" transform="rotate(-0 411.02069 339.20979)">Perception layer</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="698.67931" y="338.79379" transform="rotate(-0 698.67931 338.79379)">sensors, actuators</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="554.85" y="89.84671" transform="rotate(-0 554.85 89.84671)">5-layer</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p90ddc7a7bc">
+   <rect x="10.8" y="10.8" width="725.4" height="376.992"/>
+  </clipPath>
+ </defs>
+</svg>

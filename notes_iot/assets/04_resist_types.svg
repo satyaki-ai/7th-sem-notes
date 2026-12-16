@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="969.84pt" height="256.737222pt" viewBox="0 0 969.84 256.737222" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:06:10.900144</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 256.737222 
+L 969.84 256.737222 
+L 969.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.208 196.841464 
+L 303.552 196.841464 
+L 303.552 147.745706 
+L 26.208 147.745706 
+z
+" clip-path="url(#pa6d4b8096d)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 26.208 147.745706 
+L 118.656 147.745706 
+L 118.656 113.378676 
+L 26.208 113.378676 
+z
+" clip-path="url(#pa6d4b8096d)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 180.288 147.745706 
+L 303.552 147.745706 
+L 303.552 113.378676 
+L 180.288 113.378676 
+z
+" clip-path="url(#pa6d4b8096d)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(102.818688 218.1913)">EXPOSED part washes away</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(73.346938 228.753706)">(pattern = copy of the mask's dark parts)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start" x="10.8" y="19.006312" transform="rotate(-0 10.8 19.006312)">Positive resist</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 346.248 196.841464 
+L 623.592 196.841464 
+L 623.592 147.745706 
+L 346.248 147.745706 
+z
+" clip-path="url(#p1e2d0c1de2)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 438.696 147.745706 
+L 500.328 147.745706 
+L 500.328 113.378676 
+L 438.696 113.378676 
+z
+" clip-path="url(#p1e2d0c1de2)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(409.665563 218.1913)">EXPOSED part stays (cross-linked)</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(415.225375 228.753706)">(pattern = inverse of the mask)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start" x="330.84" y="19.006312" transform="rotate(-0 330.84 19.006312)">Negative resist</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_7">
+    <path d="M 666.288 196.841464 
+L 943.632 196.841464 
+L 943.632 147.745706 
+L 666.288 147.745706 
+z
+" clip-path="url(#p6dc2882a6a)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 666.288 147.745706 
+L 758.736 147.745706 
+L 758.736 108.4691 
+L 666.288 108.4691 
+z
+" clip-path="url(#p6dc2882a6a)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 820.368 147.745706 
+L 943.632 147.745706 
+L 943.632 108.4691 
+L 820.368 108.4691 
+z
+" clip-path="url(#p6dc2882a6a)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 666.288 108.4691 
+L 758.736 108.4691 
+L 758.736 96.195161 
+L 666.288 96.195161 
+z
+" clip-path="url(#p6dc2882a6a)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 820.368 108.4691 
+L 943.632 108.4691 
+L 943.632 96.195161 
+L 820.368 96.195161 
+z
+" clip-path="url(#p6dc2882a6a)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 758.736 147.745706 
+L 820.368 147.745706 
+L 820.368 135.471767 
+L 758.736 135.471767 
+z
+" clip-path="url(#p6dc2882a6a)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(717.668125 218.1913)">metal deposited OVER patterned resist;</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(706.472188 228.753706)">dissolving the resist lifts off the metal on top</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start" x="650.88" y="19.006312" transform="rotate(-0 650.88 19.006312)">Lift-off (for Au/Pt IDTs)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa6d4b8096d">
+   <rect x="10.8" y="25.006312" width="308.16" height="220.930909"/>
+  </clipPath>
+  <clipPath id="p1e2d0c1de2">
+   <rect x="330.84" y="25.006312" width="308.16" height="220.930909"/>
+  </clipPath>
+  <clipPath id="p6dc2882a6a">
+   <rect x="650.88" y="25.006312" width="308.16" height="220.930909"/>
+  </clipPath>
+ </defs>
+</svg>

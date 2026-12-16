@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="747pt" height="309.888pt" viewBox="0 0 747 309.888" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:06:09.470391</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 309.888 
+L 747 309.888 
+L 747 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.89 261.485217 
+L 325.14 261.485217 
+L 325.14 73.471304 
+L 22.89 73.471304 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.234 186.279652 
+L 106.311 186.279652 
+Q 113.565 186.279652 113.565 178.759096 
+L 113.565 131.128904 
+Q 113.565 123.608348 106.311 123.608348 
+L 42.234 123.608348 
+Q 34.98 123.608348 34.98 131.128904 
+L 34.98 178.759096 
+Q 34.98 186.279652 42.234 186.279652 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #ffffff; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 132.909 186.279652 
+L 196.986 186.279652 
+Q 204.24 186.279652 204.24 178.759096 
+L 204.24 131.128904 
+Q 204.24 123.608348 196.986 123.608348 
+L 132.909 123.608348 
+Q 125.655 123.608348 125.655 131.128904 
+L 125.655 178.759096 
+Q 125.655 186.279652 132.909 186.279652 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #ffffff; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 223.584 186.279652 
+L 305.796 186.279652 
+Q 313.05 186.279652 313.05 178.759096 
+L 313.05 131.128904 
+Q 313.05 123.608348 305.796 123.608348 
+L 223.584 123.608348 
+Q 216.33 123.608348 216.33 131.128904 
+L 216.33 178.759096 
+Q 216.33 186.279652 223.584 186.279652 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 329.155901 167.478261 
+Q 355.366093 167.478261 381.576286 167.478261 
+" clip-path="url(#p7513738ba7)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 335.555901 170.678261 
+L 329.155901 167.478261 
+L 335.555901 164.278261 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 375.176286 164.278261 
+L 381.576286 167.478261 
+L 375.176286 170.678261 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 385.59 261.485217 
+L 566.94 261.485217 
+L 566.94 73.471304 
+L 385.59 73.471304 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 570.950735 167.478261 
+Q 591.11884 167.478261 611.286944 167.478261 
+" clip-path="url(#p7513738ba7)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 577.350735 170.678261 
+L 570.950735 167.478261 
+L 577.350735 164.278261 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 604.886944 164.278261 
+L 611.286944 167.478261 
+L 604.886944 170.678261 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 622.554 211.348174 
+L 716.856 211.348174 
+Q 724.11 211.348174 724.11 203.827617 
+L 724.11 131.128904 
+Q 724.11 123.608348 716.856 123.608348 
+L 622.554 123.608348 
+Q 615.3 123.608348 615.3 131.128904 
+L 615.3 203.827617 
+Q 615.3 211.348174 622.554 211.348174 
+z
+" clip-path="url(#p7513738ba7)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="373.5" y="31.598352" transform="rotate(-0 373.5 31.598352)">IEEE 1451 smart transducer model: TIM + TEDS + NCAP</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="373.5" y="51.367438" transform="rotate(-0 373.5 51.367438)">makes sensors plug-and-play on any network</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="174.015" y="92.272696" transform="rotate(-0 174.015 92.272696)">TIM: Transducer Interface Module</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(54.518562 152.2435)">sensors /</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(53.428875 163.471063)">actuators</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(138.442312 151.87225)">signal cond.</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(139.593187 163.30125)">+ ADC/DAC</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(253.041 147.147063)">TEDS</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(241.297812 157.367438)">(ID, range,</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(239.686312 168.707063)">calibration)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'" transform="translate(69.709312 226.334399)">IEEE 1451.2 (wired point-to-point), .3 (multidrop),</text>
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'" transform="translate(56.916375 236.416696)">.4 (mixed-mode analog + TEDS), .5 (wireless), .7 (RFID)</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_10">
+     <path d="M 329.641523 155.712337 
+L 381.088477 155.712337 
+Q 382.988477 155.712337 382.988477 153.812337 
+L 382.988477 131.007141 
+Q 382.988477 129.107141 381.088477 129.107141 
+L 329.641523 129.107141 
+Q 327.741523 129.107141 327.741523 131.007141 
+L 327.741523 153.812337 
+Q 327.741523 155.712337 329.641523 155.712337 
+z
+" style="fill: #ffffff; opacity: 0.9"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(329.641523 139.176585)">transducer</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(334.18 150.579182)">interface</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="476.265" y="104.806957" transform="rotate(-0 476.265 104.806957)">NCAP</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'" transform="translate(438.513688 137.762897)">Network Capable</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'" transform="translate(429.089437 148.325303)">Application Processor</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'" transform="translate(429.922687 158.887709)">reads TEDS, runs the</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'" transform="translate(432.8975 169.450115)">application, talks to</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'" transform="translate(414.4505 180.012522)">the network (1451.1 model)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(643.171172 159.583573)">IoT network</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(647.134687 170.30412)">(Ethernet,</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(642.167812 181.55412)">Wi-Fi, cloud)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7513738ba7">
+   <rect x="10.8" y="10.8" width="725.4" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

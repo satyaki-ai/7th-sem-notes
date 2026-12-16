@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1005.84pt" height="484.92pt" viewBox="0 0 1005.84 484.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:06:10.462996</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 484.92 
+L 1005.84 484.92 
+L 1005.84 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.6575 222.096186 
+L 236.0925 222.096186 
+L 236.0925 178.993468 
+L 22.6575 178.993468 
+z
+" clip-path="url(#p50e1ad7125)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 22.6575 178.993468 
+L 236.0925 178.993468 
+L 236.0925 161.752381 
+L 22.6575 161.752381 
+z
+" clip-path="url(#p50e1ad7125)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="10.8" y="54.460994" transform="rotate(-0 10.8 54.460994)">1 Clean + metal film</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 271.6875 222.096186 
+L 485.1225 222.096186 
+L 485.1225 178.993468 
+L 271.6875 178.993468 
+z
+" clip-path="url(#p0350906d8d)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 271.6875 178.993468 
+L 485.1225 178.993468 
+L 485.1225 161.752381 
+L 271.6875 161.752381 
+z
+" clip-path="url(#p0350906d8d)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 271.6875 161.752381 
+L 485.1225 161.752381 
+L 485.1225 131.580479 
+L 271.6875 131.580479 
+z
+" clip-path="url(#p0350906d8d)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(335.090531 233.565248)">spin 3000–5000 rpm</text>
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(331.517906 243.647545)">then soft-bake ~95 °C</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="259.83" y="54.460994" transform="rotate(-0 259.83 54.460994)">2 Spin-coat photoresist</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_7">
+    <path d="M 520.7175 222.096186 
+L 734.1525 222.096186 
+L 734.1525 178.993468 
+L 520.7175 178.993468 
+z
+" clip-path="url(#p6cd8f307ec)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 520.7175 178.993468 
+L 734.1525 178.993468 
+L 734.1525 161.752381 
+L 520.7175 161.752381 
+z
+" clip-path="url(#p6cd8f307ec)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 520.7175 161.752381 
+L 734.1525 161.752381 
+L 734.1525 131.580479 
+L 520.7175 131.580479 
+z
+" clip-path="url(#p6cd8f307ec)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 515.9745 101.408576 
+L 738.8955 101.408576 
+L 738.8955 90.632897 
+L 515.9745 90.632897 
+z
+" clip-path="url(#p6cd8f307ec)" style="fill: #eef3ff; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 556.29 101.408576 
+L 603.72 101.408576 
+L 603.72 90.632897 
+L 556.29 90.632897 
+z
+" clip-path="url(#p6cd8f307ec)" style="fill: #333333; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 651.15 101.408576 
+L 698.58 101.408576 
+L 698.58 90.632897 
+L 651.15 90.632897 
+z
+" clip-path="url(#p6cd8f307ec)" style="fill: #333333; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 532.575 64.618286 
+Q 532.575 96.023049 532.575 125.638956 
+" style="fill: none; stroke: #7a3fd1; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 534.775 121.238956 
+L 532.575 125.638956 
+L 530.375 121.238956 
+" style="fill: none; stroke: #7a3fd1; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 627.435 64.618286 
+Q 627.435 96.023049 627.435 125.638956 
+" style="fill: none; stroke: #7a3fd1; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 629.635 121.238956 
+L 627.435 125.638956 
+L 625.235 121.238956 
+" style="fill: none; stroke: #7a3fd1; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 722.295 64.618286 
+Q 722.295 96.023049 722.295 125.638956 
+" style="fill: none; stroke: #7a3fd1; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 724.495 121.238956 
+L 722.295 125.638956 
+L 720.095 121.238956 
+" style="fill: none; stroke: #7a3fd1; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(549.522375 233.565248)">light passes where the mask is clear;</text>
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(557.789156 243.647545)">dark mask areas shield the resist</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="508.86" y="54.460994" transform="rotate(-0 508.86 54.460994)">3 UV exposure through mask</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_16">
+    <path d="M 769.7475 222.096186 
+L 983.1825 222.096186 
+L 983.1825 178.993468 
+L 769.7475 178.993468 
+z
+" clip-path="url(#p741951960c)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 769.7475 178.993468 
+L 983.1825 178.993468 
+L 983.1825 161.752381 
+L 769.7475 161.752381 
+z
+" clip-path="url(#p741951960c)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 805.32 161.752381 
+L 852.75 161.752381 
+L 852.75 131.580479 
+L 805.32 131.580479 
+z
+" clip-path="url(#p741951960c)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 900.18 161.752381 
+L 947.61 161.752381 
+L 947.61 131.580479 
+L 900.18 131.580479 
+z
+" clip-path="url(#p741951960c)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="876.465" y="243.647545" transform="rotate(-0 876.465 243.647545)">exposed resist dissolves</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="757.89" y="54.460994" transform="rotate(-0 757.89 54.460994)">4 Develop (positive resist)</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_20">
+    <path d="M 22.6575 441.792962 
+L 236.0925 441.792962 
+L 236.0925 398.690244 
+L 22.6575 398.690244 
+z
+" clip-path="url(#pb606a06e09)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 22.6575 398.690244 
+L 236.0925 398.690244 
+L 236.0925 381.449157 
+L 22.6575 381.449157 
+z
+" clip-path="url(#pb606a06e09)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 58.23 381.449157 
+L 105.66 381.449157 
+L 105.66 351.277254 
+L 58.23 351.277254 
+z
+" clip-path="url(#pb606a06e09)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 153.09 381.449157 
+L 200.52 381.449157 
+L 200.52 351.277254 
+L 153.09 351.277254 
+z
+" clip-path="url(#pb606a06e09)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="129.375" y="463.344321" transform="rotate(-0 129.375 463.344321)">~120 °C, resist hardens</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="10.8" y="274.15777" transform="rotate(-0 10.8 274.15777)">5 Hard-bake</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_24">
+    <path d="M 271.6875 441.792962 
+L 485.1225 441.792962 
+L 485.1225 398.690244 
+L 271.6875 398.690244 
+z
+" clip-path="url(#p9844520646)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 307.26 398.690244 
+L 354.69 398.690244 
+L 354.69 381.449157 
+L 307.26 381.449157 
+z
+" clip-path="url(#p9844520646)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 402.12 398.690244 
+L 449.55 398.690244 
+L 449.55 381.449157 
+L 402.12 381.449157 
+z
+" clip-path="url(#p9844520646)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 307.26 381.449157 
+L 354.69 381.449157 
+L 354.69 351.277254 
+L 307.26 351.277254 
+z
+" clip-path="url(#p9844520646)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 402.12 381.449157 
+L 449.55 381.449157 
+L 449.55 351.277254 
+L 402.12 351.277254 
+z
+" clip-path="url(#p9844520646)" style="fill: #e86f8f; stroke: #e86f8f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="378.405" y="463.344321" transform="rotate(-0 378.405 463.344321)">wet etch or RIE</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="259.83" y="274.15777" transform="rotate(-0 259.83 274.15777)">6 Etch unprotected metal</text>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_29">
+    <path d="M 520.7175 441.792962 
+L 734.1525 441.792962 
+L 734.1525 398.690244 
+L 520.7175 398.690244 
+z
+" clip-path="url(#pb8450e25bf)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 556.29 398.690244 
+L 603.72 398.690244 
+L 603.72 381.449157 
+L 556.29 381.449157 
+z
+" clip-path="url(#pb8450e25bf)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 651.15 398.690244 
+L 698.58 398.690244 
+L 698.58 381.449157 
+L 651.15 381.449157 
+z
+" clip-path="url(#pb8450e25bf)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="627.435" y="463.344321" transform="rotate(-0 627.435 463.344321)">acetone / O₂ plasma</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="508.86" y="274.15777" transform="rotate(-0 508.86 274.15777)">7 Strip resist</text>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_32">
+    <path d="M 769.7475 441.792962 
+L 983.1825 441.792962 
+L 983.1825 398.690244 
+L 769.7475 398.690244 
+z
+" clip-path="url(#pa8851c571d)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 781.605 398.690244 
+L 805.32 398.690244 
+L 805.32 381.449157 
+L 781.605 381.449157 
+z
+" clip-path="url(#pa8851c571d)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 829.035 398.690244 
+L 852.75 398.690244 
+L 852.75 381.449157 
+L 829.035 381.449157 
+z
+" clip-path="url(#pa8851c571d)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 876.465 398.690244 
+L 900.18 398.690244 
+L 900.18 381.449157 
+L 876.465 381.449157 
+z
+" clip-path="url(#pa8851c571d)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 923.895 398.690244 
+L 947.61 398.690244 
+L 947.61 381.449157 
+L 923.895 381.449157 
+z
+" clip-path="url(#pa8851c571d)" style="fill: #d4a017; stroke: #d4a017; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="876.465" y="463.344321" transform="rotate(-0 876.465 463.344321)">e.g. IDT fingers (top view: comb)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="757.89" y="274.15777" transform="rotate(-0 757.89 274.15777)">Result: patterned electrodes</text>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="502.92" y="19.918125" transform="rotate(-0 502.92 19.918125)">Photolithography (positive resist + etching): the 7 steps     legend: grey = substrate, gold = metal, pink = photoresist</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p50e1ad7125">
+   <rect x="10.8" y="60.460994" width="237.15" height="193.96223"/>
+  </clipPath>
+  <clipPath id="p0350906d8d">
+   <rect x="259.83" y="60.460994" width="237.15" height="193.96223"/>
+  </clipPath>
+  <clipPath id="p6cd8f307ec">
+   <rect x="508.86" y="60.460994" width="237.15" height="193.96223"/>
+  </clipPath>
+  <clipPath id="p741951960c">
+   <rect x="757.89" y="60.460994" width="237.15" height="193.96223"/>
+  </clipPath>
+  <clipPath id="pb606a06e09">
+   <rect x="10.8" y="280.15777" width="237.15" height="193.96223"/>
+  </clipPath>
+  <clipPath id="p9844520646">
+   <rect x="259.83" y="280.15777" width="237.15" height="193.96223"/>
+  </clipPath>
+  <clipPath id="pb8450e25bf">
+   <rect x="508.86" y="280.15777" width="237.15" height="193.96223"/>
+  </clipPath>
+  <clipPath id="pa8851c571d">
+   <rect x="757.89" y="280.15777" width="237.15" height="193.96223"/>
+  </clipPath>
+ </defs>
+</svg>

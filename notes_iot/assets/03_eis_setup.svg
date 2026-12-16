@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.9pt" height="309.888pt" viewBox="0 0 774.9 309.888" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T12:00:10.508908</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 309.888 
+L 774.9 309.888 
+L 774.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.888 246.672 
+L 144.51075 246.672 
+Q 152.04375 246.672 152.04375 238.8096 
+L 152.04375 97.2864 
+Q 152.04375 89.424 144.51075 89.424 
+L 30.888 89.424 
+Q 23.355 89.424 23.355 97.2864 
+L 23.355 238.8096 
+Q 23.355 246.672 30.888 246.672 
+z
+" clip-path="url(#p97e359541c)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 154.043784 168.048 
+Q 161.459356 168.048 166.862468 168.048 
+" clip-path="url(#p97e359541c)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 160.462468 164.848 
+L 166.862468 168.048 
+L 160.462468 171.248 
+z
+" clip-path="url(#p97e359541c)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 178.40925 246.672 
+L 292.032 246.672 
+Q 299.565 246.672 299.565 238.8096 
+L 299.565 97.2864 
+Q 299.565 89.424 292.032 89.424 
+L 178.40925 89.424 
+Q 170.87625 89.424 170.87625 97.2864 
+L 170.87625 238.8096 
+Q 170.87625 246.672 178.40925 246.672 
+z
+" clip-path="url(#p97e359541c)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 301.565034 168.048 
+Q 308.980606 168.048 314.383718 168.048 
+" clip-path="url(#p97e359541c)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 307.983718 164.848 
+L 314.383718 168.048 
+L 307.983718 171.248 
+z
+" clip-path="url(#p97e359541c)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 325.9305 246.672 
+L 439.55325 246.672 
+Q 447.08625 246.672 447.08625 238.8096 
+L 447.08625 97.2864 
+Q 447.08625 89.424 439.55325 89.424 
+L 325.9305 89.424 
+Q 318.3975 89.424 318.3975 97.2864 
+L 318.3975 238.8096 
+Q 318.3975 246.672 325.9305 246.672 
+z
+" clip-path="url(#p97e359541c)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 449.086284 168.048 
+Q 456.501856 168.048 461.904968 168.048 
+" clip-path="url(#p97e359541c)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 455.504968 164.848 
+L 461.904968 168.048 
+L 455.504968 171.248 
+z
+" clip-path="url(#p97e359541c)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 473.45175 246.672 
+L 587.0745 246.672 
+Q 594.6075 246.672 594.6075 238.8096 
+L 594.6075 97.2864 
+Q 594.6075 89.424 587.0745 89.424 
+L 473.45175 89.424 
+Q 465.91875 89.424 465.91875 97.2864 
+L 465.91875 238.8096 
+Q 465.91875 246.672 473.45175 246.672 
+z
+" clip-path="url(#p97e359541c)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 596.607534 168.048 
+Q 604.023106 168.048 609.426218 168.048 
+" clip-path="url(#p97e359541c)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 603.026218 164.848 
+L 609.426218 168.048 
+L 603.026218 171.248 
+z
+" clip-path="url(#p97e359541c)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 620.973 246.672 
+L 734.59575 246.672 
+Q 742.12875 246.672 742.12875 238.8096 
+L 742.12875 97.2864 
+Q 742.12875 89.424 734.59575 89.424 
+L 620.973 89.424 
+Q 613.44 89.424 613.44 97.2864 
+L 613.44 238.8096 
+Q 613.44 246.672 620.973 246.672 
+z
+" clip-path="url(#p97e359541c)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="32.025656" transform="rotate(-0 387.45 32.025656)">Impedance spectroscopy: measure Z at many frequencies, then fit a model</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="387.45" y="52.848759" transform="rotate(-0 387.45 52.848759)">small AC signal (≈ 5–10 mV) swept from mHz–Hz up to MHz</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(73.261562 153.016813)">Signal</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(64.490188 164.495828)">generator</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(51.883906 176.874453)">v(t) = V₀ sin ωt</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(69.491281 188.266813)">sweep f</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(215.801547 159.719453)">SENSOR</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(203.409703 170.999453)">(electrodes +</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(205.013578 182.391813)">sensing film)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(344.841516 153.927438)">Measure V and I</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(349.220594 164.766813)">(potentiostat /</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(331.993625 176.516813)">impedance analyser /</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(356.111234 188.619313)">LCR meter)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(508.830391 152.933828)">Compute</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(506.329844 165.119313)">Z(ω) = V/I</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(493.494438 176.422813)">|Z| and phase θ</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(509.563297 189.177438)">at each f</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(649.575563 153.016813)">Plot Nyquist</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(658.792703 165.197891)">+ Bode;</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(646.646875 176.516813)">fit equivalent</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(645.792797 188.624453)">circuit (CNLS)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="387.45" y="281.937254" transform="rotate(-0 387.45 281.937254)">Z(ω) = Z′ + jZ″ = |Z|·e^(jθ)   ·   each physical process has its own time constant, so it shows up at its own frequency</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p97e359541c">
+   <rect x="10.8" y="10.8" width="753.3" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

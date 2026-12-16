@@ -1,0 +1,11 @@
+sequenceDiagram
+  participant S as Temperature sensor
+  participant B as MQTT broker
+  participant A as Phone app
+  participant D as Dashboard
+  A->>B: SUBSCRIBE home/kitchen/temp
+  D->>B: SUBSCRIBE home/+/temp
+  S->>B: PUBLISH home/kitchen/temp = 31.5
+  B->>A: home/kitchen/temp = 31.5
+  B->>D: home/kitchen/temp = 31.5
+  Note over B: broker decouples sender and receivers

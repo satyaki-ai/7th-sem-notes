@@ -47,10 +47,12 @@ git pull upstream main
 | E-Commerce & ERP (everything in one file) | `notes/E-Commerce_ERP_Complete_Notes.md` |
 | E-Commerce & ERP (topic by topic) | `notes/README.md`, then pick a unit |
 | Social Network Analysis | `SNA_Notes.md` |
+| Internet of Things (everything in one file) | `notes_iot/IoT_Complete_Notes.md` |
+| Internet of Things (topic by topic) | `notes_iot/README.md`, then pick a unit |
 
 ## Tips
 
-- Keep the `notes/assets` and `sna_diagrams` folders where they are. The pictures load from them.
+- Keep the `notes/assets`, `notes_iot/assets` and `sna_diagrams` folders where they are. The pictures load from them.
 - To get new notes later, open the terminal in the folder and run `git pull`.
 - If the preview shows no pictures, check that you opened the **whole folder** in VS Code, not just one file.
 

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="431.856pt" viewBox="0 0 691.2 431.856" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:54:46.764460</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 431.856 
+L 691.2 431.856 
+L 691.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 71.672727 383.76 
+L 315.163636 383.76 
+L 315.163636 135.12 
+L 71.672727 135.12 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 144.72 135.12 
+L 242.116364 135.12 
+L 242.116364 116.472 
+L 144.72 116.472 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #666666; stroke: #666666; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 89.934545 172.416 
+L 296.901818 172.416 
+L 296.901818 158.7408 
+L 89.934545 158.7408 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #333333; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 89.934545 271.872 
+L 296.901818 271.872 
+L 296.901818 258.1968 
+L 89.934545 258.1968 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #777777; stroke: #777777; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 89.934545 358.896 
+L 296.901818 358.896 
+L 296.901818 345.2208 
+L 89.934545 345.2208 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #333333; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 383.341091 271.872 
+L 502.651636 271.872 
+Q 509.956364 271.872 509.956364 264.4128 
+L 509.956364 192.3072 
+Q 509.956364 184.848 502.651636 184.848 
+L 383.341091 184.848 
+Q 376.036364 184.848 376.036364 192.3072 
+L 376.036364 264.4128 
+Q 376.036364 271.872 383.341091 271.872 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #d4f3ec; stroke: #00b894; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 511.958208 228.36 
+Q 528.218259 228.36 542.465848 228.36 
+" clip-path="url(#pbe4d99b6f7)" style="fill: none; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 536.065848 225.16 
+L 542.465848 228.36 
+L 536.065848 231.56 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #444444; stroke: #444444; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 553.784727 259.44 
+L 660.920727 259.44 
+Q 668.225455 259.44 668.225455 251.9808 
+L 668.225455 204.7392 
+Q 668.225455 197.28 660.920727 197.28 
+L 553.784727 197.28 
+Q 546.48 197.28 546.48 204.7392 
+L 546.48 251.9808 
+Q 546.48 259.44 553.784727 259.44 
+z
+" clip-path="url(#pbe4d99b6f7)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="345.6" y="31.521656" transform="rotate(-0 345.6 31.521656)">Electrochemical gas sensor (CO, H₂S, NO₂, SO₂, O₂)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="345.6" y="51.101559" transform="rotate(-0 345.6 51.101559)">gas reacts at the working electrode → electrons flow → current ∝ concentration</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'" transform="translate(146.380119 90.369594)">capillary / membrane</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'" transform="translate(158.268369 100.932)">(gas diffuses in)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="193.418182" y="186.0912" transform="rotate(-0 193.418182 186.0912)">Working (sensing) electrode</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="193.418182" y="285.5472" transform="rotate(-0 193.418182 285.5472)">Reference electrode</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="193.418182" y="330.3024" transform="rotate(-0 193.418182 330.3024)">Counter electrode</text>
+   </g>
+   <g id="text_7">
+    <text style="font-style: italic; font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="193.418182" y="228.36" transform="rotate(-0 193.418182 228.36)">electrolyte (e.g. H₂SO₄ gel)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(410.402301 213.968438)">potentiostat +</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(406.459879 225.218438)">transimpedance</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(423.045192 236.468438)">amplifier</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(431.959411 248.515781)">I → V</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 296.901818 166.2 
+L 351.687273 166.2 
+L 351.687273 209.712 
+L 376.036364 209.712 
+" clip-path="url(#pbe4d99b6f7)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 296.901818 265.656 
+L 351.687273 265.656 
+L 351.687273 228.36 
+L 376.036364 228.36 
+" clip-path="url(#pbe4d99b6f7)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 296.901818 352.68 
+L 363.861818 352.68 
+L 363.861818 247.008 
+L 376.036364 247.008 
+" clip-path="url(#pbe4d99b6f7)" style="fill: none; stroke: #222222; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(589.500071 225.078813)">reading</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(591.02904 236.828813)">in ppm</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(412.56 100.840879)">At working electrode:  CO + H₂O → CO₂ + 2H⁺ + 2e⁻</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(412.56 112.123449)">At counter electrode:  ½O₂ + 2H⁺ + 2e⁻ → H₂O</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(376.036364 310.557484)">✓ low power, linear, selective</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(376.036364 321.6)">✗ life 2–3 years, needs calibration</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbe4d99b6f7">
+   <rect x="10.8" y="10.8" width="669.6" height="410.256"/>
+  </clipPath>
+ </defs>
+</svg>

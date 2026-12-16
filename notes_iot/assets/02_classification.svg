@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="802.8pt" height="387.504pt" viewBox="0 0 802.8 387.504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T11:54:42.165319</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 387.504 
+L 802.8 387.504 
+L 802.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 324.582 99.121655 
+L 478.218 99.121655 
+Q 486.03 99.121655 486.03 91.551228 
+L 486.03 68.839945 
+Q 486.03 61.269517 478.218 61.269517 
+L 324.582 61.269517 
+Q 316.77 61.269517 316.77 68.839945 
+L 316.77 91.551228 
+Q 316.77 99.121655 324.582 99.121655 
+z
+" clip-path="url(#p960091792f)" style="fill: #1e1d1b; stroke: #1e1d1b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31.632 357.777931 
+L 137.094 357.777931 
+Q 144.906 357.777931 144.906 350.207503 
+L 144.906 169.778979 
+Q 144.906 162.208552 137.094 162.208552 
+L 31.632 162.208552 
+Q 23.82 162.208552 23.82 169.778979 
+L 23.82 350.207503 
+Q 23.82 357.777931 31.632 357.777931 
+z
+" clip-path="url(#p960091792f)" style="fill: #d4ecd8; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 399.440772 99.503723 
+Q 242.885062 130.03354 87.755923 160.285162 
+" clip-path="url(#p960091792f)" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 94.650088 162.201014 
+L 87.755923 160.285162 
+L 93.425104 155.919341 
+z
+" clip-path="url(#p960091792f)" style="fill: #444444; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 160.53 357.777931 
+L 265.992 357.777931 
+Q 273.804 357.777931 273.804 350.207503 
+L 273.804 169.778979 
+Q 273.804 162.208552 265.992 162.208552 
+L 160.53 162.208552 
+Q 152.718 162.208552 152.718 169.778979 
+L 152.718 350.207503 
+Q 152.718 357.777931 160.53 357.777931 
+z
+" clip-path="url(#p960091792f)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 399.502419 99.745227 
+Q 307.332298 130.033644 216.542977 159.868309 
+" clip-path="url(#p960091792f)" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 223.622111 160.910356 
+L 216.542977 159.868309 
+L 221.624095 154.83023 
+z
+" clip-path="url(#p960091792f)" style="fill: #444444; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 289.428 357.777931 
+L 394.89 357.777931 
+Q 402.702 357.777931 402.702 350.207503 
+L 402.702 169.778979 
+Q 402.702 162.208552 394.89 162.208552 
+L 289.428 162.208552 
+Q 281.616 162.208552 281.616 169.778979 
+L 281.616 350.207503 
+Q 281.616 357.777931 289.428 357.777931 
+z
+" clip-path="url(#p960091792f)" style="fill: #dbeafb; stroke: #257de0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 400.016963 100.565022 
+Q 371.779247 130.034499 344.547105 158.454537 
+" clip-path="url(#p960091792f)" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 351.285497 156.047448 
+L 344.547105 158.454537 
+L 346.66447 151.61957 
+z
+" clip-path="url(#p960091792f)" style="fill: #444444; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 418.326 357.777931 
+L 523.788 357.777931 
+Q 531.6 357.777931 531.6 350.207503 
+L 531.6 169.778979 
+Q 531.6 162.208552 523.788 162.208552 
+L 418.326 162.208552 
+Q 410.514 162.208552 410.514 169.778979 
+L 410.514 350.207503 
+Q 410.514 357.777931 418.326 357.777931 
+z
+" clip-path="url(#p960091792f)" style="fill: #e3defa; stroke: #6a4ce2; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 402.894411 100.448043 
+Q 436.227889 130.033692 468.474335 158.654529 
+" clip-path="url(#p960091792f)" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 465.811966 152.012859 
+L 468.474335 158.654529 
+L 461.563577 156.799422 
+z
+" clip-path="url(#p960091792f)" style="fill: #444444; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 547.224 357.777931 
+L 652.686 357.777931 
+Q 660.498 357.777931 660.498 350.207503 
+L 660.498 169.778979 
+Q 660.498 162.208552 652.686 162.208552 
+L 547.224 162.208552 
+Q 539.412 162.208552 539.412 169.778979 
+L 539.412 350.207503 
+Q 539.412 357.777931 547.224 357.777931 
+z
+" clip-path="url(#p960091792f)" style="fill: #fbdcdc; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 403.311746 99.716926 
+Q 500.677702 130.034297 596.65593 159.919564 
+" clip-path="url(#p960091792f)" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 591.496655 154.961553 
+L 596.65593 159.919564 
+L 589.593956 161.072178 
+z
+" clip-path="url(#p960091792f)" style="fill: #444444; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 676.122 357.777931 
+L 781.584 357.777931 
+Q 789.396 357.777931 789.396 350.207503 
+L 789.396 169.778979 
+Q 789.396 162.208552 781.584 162.208552 
+L 676.122 162.208552 
+Q 668.31 162.208552 668.31 169.778979 
+L 668.31 350.207503 
+Q 668.31 357.777931 676.122 357.777931 
+z
+" clip-path="url(#p960091792f)" style="fill: #fcefcc; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 403.366137 99.492874 
+Q 565.127436 130.034411 725.460524 160.306293 
+" clip-path="url(#p960091792f)" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 719.765326 155.974468 
+L 725.460524 160.306293 
+L 718.577945 162.263357 
+z
+" clip-path="url(#p960091792f)" style="fill: #444444; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="401.4" y="31.660691" transform="rotate(-0 401.4 31.660691)">Classification of sensors (6 ways to classify)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="401.4" y="51.583546" transform="rotate(-0 401.4 51.583546)">mnemonic 'MP-OCPA': Measurand, Power, Output, Contact, Principle, Application</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="401.4" y="84.563399" transform="rotate(-0 401.4 84.563399)">SENSORS</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="84.363" y="186.887012" transform="rotate(-0 84.363 186.887012)">1 By measurand</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(28.242242 248.183309)">Physical: temp, pressure,</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(32.138078 260.198309)">force, light, sound, flow</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(42.518398 272.213309)">Chemical: gas, pH,</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(64.712078 284.228309)">humidity</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(28.856898 296.243309)">Biological: glucose, DNA,</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(37.352922 308.596926)">bacteria (biosensors)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="213.261" y="186.887012" transform="rotate(-0 213.261 186.887012)">2 By power need</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(179.22893 248.183309)">Self-generating</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(152.944031 260.198309)">(no supply): thermocouple,</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(161.91982 272.213309)">piezo, photovoltaic cell</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(157.277219 284.228309)">Need excitation (supply):</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(162.77575 296.651458)">RTD, thermistor, strain</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(173.735266 308.258309)">gauge, capacitive</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="342.159" y="186.886622" transform="rotate(-0 342.159 186.886622)">3 By output</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(286.862188 254.190809)">Analog: voltage / current</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(300.636328 266.544426)">(LM35, thermistor)</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(292.349594 278.220809)">Digital: I²C, SPI, 1-wire</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(302.827953 290.569559)">(DHT22, BME280,</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(319.792883 302.584559)">DS18B20)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="471.057" y="186.886622" transform="rotate(-0 471.057 186.886622)">4 By contact</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(418.515016 254.190809)">Contact: thermocouple,</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(417.951117 266.205809)">soil probe, pH electrode</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(436.608438 278.94602)">Non-contact: IR</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(415.416008 290.643958)">thermometer, ultrasonic,</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(423.458688 302.658958)">radar, LiDAR, camera</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="599.955" y="186.887012" transform="rotate(-0 599.955 186.887012)">5 By principle</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(551.427055 254.190809)">resistive · capacitive ·</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(544.108195 266.205809)">inductive · piezoelectric ·</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(544.487141 278.220809)">optical · acoustic (SAW) ·</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(561.782344 291.097997)">electrochemical ·</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(554.638008 303.112997)">thermoelectric · Hall</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="728.853" y="186.887012" transform="rotate(-0 728.853 186.887012)">6 By application</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(671.934023 261.060497)">environmental · medical ·</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(672.201719 272.213309)">automotive · agriculture ·</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(681.786602 285.090497)">industrial · consumer</text>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans'" transform="translate(675.211727 296.243309)">(smartphone, wearable)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p960091792f">
+   <rect x="10.8" y="10.8" width="781.2" height="365.904"/>
+  </clipPath>
+ </defs>
+</svg>
