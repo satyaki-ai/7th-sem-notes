@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/hero.svg" alt="Notes I wish everyone had. Free exam notes in simple words for B.Tech AIML semester 7." width="100%">
+<img src="assets/readme/hero.svg" alt="Notes I wish everyone had. Free exam notes in simple words for B.Tech AIML and CSE semester 7." width="100%">
 
 <br>
 
@@ -11,7 +11,7 @@ Nothing to install. Works on your phone.
 
 <br>
 
-<img src="assets/readme/stats.svg" alt="3 subjects, 190 diagrams and figures, 2 past papers fully solved, free for everyone." width="100%">
+<img src="assets/readme/stats.svg" alt="7 subjects, 338 diagrams and figures, 3 past papers fully solved, free for everyone." width="100%">
 
 </div>
 
@@ -25,16 +25,35 @@ I'm **Satyaki Mandal**, a B.Tech AIML student. Exam syllabi are long and textboo
 
 ## <img src="assets/readme/i-books.svg" width="22" height="22" alt=""> Subjects available right now
 
+**For B.Tech AIML**
+
 | Subject | Start reading | On the website |
 |---|---|:---:|
 | <img src="assets/readme/i-cart.svg" width="18" height="18" alt=""> **E-Commerce & ERP** | [All in one file](notes/E-Commerce_ERP_Complete_Notes.md) · [Unit by unit](notes/README.md) · [Solved paper](notes/PYQ_Solutions/PYQ_2024-25.md) | Live |
 | <img src="assets/readme/i-iot.svg" width="18" height="18" alt=""> **Internet of Things** | [All in one file](notes_iot/IoT_Complete_Notes.md) · [Unit by unit](notes_iot/README.md) · [Solved paper](notes_iot/PYQ_Solutions/PYQ_2024-25.md) | Live |
 | <img src="assets/readme/i-sna.svg" width="18" height="18" alt=""> **Social Network Analysis** | [All in one file](SNA_Notes.md) | Not yet |
 
+**For B.Tech CSE**
+
+| Subject | Start reading | On the website |
+|---|---|:---:|
+| <img src="assets/readme/i-computer.svg" width="18" height="18" alt=""> **Cloud Computing** | [All in one file](notes_cloud/Cloud_Computing_Complete_Notes.md) · [Unit by unit](notes_cloud/README.md) · [Practice paper](notes_cloud/Practice_Paper.md) | Live |
+| <img src="assets/readme/i-why.svg" width="18" height="18" alt=""> **Cyber Security** | [All in one file](notes_cyber/Cyber_Security_Complete_Notes.md) · [Unit by unit](notes_cyber/README.md) · [Practice paper](notes_cyber/Practice_Paper.md) | Live |
+| <img src="assets/readme/i-inside.svg" width="18" height="18" alt=""> **Multimedia Systems** | [All in one file](notes_multimedia/Multimedia_Systems_Complete_Notes.md) · [Unit by unit](notes_multimedia/README.md) · [Practice paper](notes_multimedia/Practice_Paper.md) | Live |
+
+**For both branches**
+
+| Subject | Start reading | On the website |
+|---|---|:---:|
+| <img src="assets/readme/i-books.svg" width="18" height="18" alt=""> **Project Management & Entrepreneurship** | [All in one file](notes_pme/PME_Complete_Notes.md) · [Unit by unit](notes_pme/README.md) · [Solved paper](notes_pme/PYQ_Solutions/PYQ_2024-25.md) | Live |
+
+> Cloud Computing, Cyber Security and Multimedia had no past paper to work from. Their importance labels come from the syllabus hours, and their practice papers are our own, not university papers.
+
 ## <img src="assets/readme/i-inside.svg" width="22" height="22" alt=""> What's inside
 
 - **Simple language**, so even a non-technical reader can follow
 - **Diagrams** you can redraw in the exam
+- **Memory maps** to recall a whole unit at a glance
 - **Past-paper focus**, so you study what carries marks first
 - **Memory tricks and quizzes** to check yourself
 
